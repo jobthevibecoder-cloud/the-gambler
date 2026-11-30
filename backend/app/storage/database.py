@@ -12,7 +12,17 @@ def get_engine():
     database_url = settings.database_url
 
     if database_url.startswith("sqlite"):
-        # SQLite specific configuration
+        # SQLite specific configuration - use absolute path
+        import os
+        db_path = database_url.replace("sqlite:///", "")
+        if not os.path.isabs(db_path):
+            # Make it relative to the backend directory
+            backend_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+            db_path = os.path.join(backend_dir, db_path)
+            # Ensure directory exists
+            os.makedirs(os.path.dirname(db_path), exist_ok=True)
+            database_url = f"sqlite:///{db_path}"
+        
         engine = create_engine(
             database_url,
             connect_args={"check_same_thread": False},

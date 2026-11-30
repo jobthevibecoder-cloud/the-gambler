@@ -90,6 +90,7 @@ class ReplayEngine:
                 provider_fixture_id=f"replay_{match.fixture_id}",
                 provider="replay",
                 competition_id=match.competition_id,
+                provider_competition_id=f"replay_{match.competition_id}",
                 competition_name=match.competition,
                 season="2026",
                 home_team_id=match.home_team_id,
@@ -130,12 +131,16 @@ class ReplayEngine:
         """Generate player objects for lineups."""
         players = []
         positions = ['GK', 'CB', 'CB', 'LB', 'RB', 'CM', 'CM', 'CAM', 'LW', 'RW', 'ST']
+        seen_players = set()
         
         for match in self.matches:
             for team_id, team_name in [(match.home_team_id, match.home_team), 
                                         (match.away_team_id, match.away_team)]:
                 for i, pos in enumerate(positions):
                     player_id = f"{team_id}_player_{i+1}"
+                    if player_id in seen_players:
+                        continue
+                    seen_players.add(player_id)
                     players.append(Player(
                         player_id=player_id,
                         provider_player_id=f"replay_{player_id}",
@@ -153,6 +158,9 @@ class ReplayEngine:
                     # Bench players
                     for j in range(5):
                         bench_id = f"{team_id}_bench_{j+1}"
+                        if bench_id in seen_players:
+                            continue
+                        seen_players.add(bench_id)
                         players.append(Player(
                             player_id=bench_id,
                             provider_player_id=f"replay_{bench_id}",
@@ -197,6 +205,7 @@ class ReplayEngine:
                     ))
                 
                 lineups.append(Lineup(
+                    lineup_id=str(uuid.uuid4()),
                     fixture_id=match.fixture_id,
                     team_id=team_id,
                     formation="4-3-3",

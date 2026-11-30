@@ -22,7 +22,7 @@ class SignalGate:
         self.max_model_uncertainty = 0.15  # Maximum model uncertainty
 
     def evaluate(self, prediction: PredictionSnapshot, features: FeatureSnapshot, 
-                 odds_snapshots: list) -> SignalDecision:
+                 odds_snapshots: list, replay_mode: bool = False) -> SignalDecision:
         """Evaluate a prediction and return a signal decision."""
         reasons = []
         signal_status = SignalStatus.NO_SIGNAL
@@ -44,7 +44,7 @@ class SignalGate:
             return self._create_decision(prediction, SignalStatus.NO_SIGNAL, reasons)
 
         # Check 2: Odds freshness
-        if not is_odds_fresh(prediction.odds_timestamp, self.max_odds_age_seconds):
+        if not is_odds_fresh(prediction.odds_timestamp, self.max_odds_age_seconds, replay_mode):
             reasons.append(f"Odds stale (> {self.max_odds_age_seconds}s)")
             return self._create_decision(prediction, SignalStatus.NO_SIGNAL, reasons)
 

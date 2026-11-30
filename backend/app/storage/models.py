@@ -133,12 +133,15 @@ class Lineup(Base):
     fetched_at = Column(DateTime, default=datetime.utcnow)
     created_at = Column(DateTime, default=datetime.utcnow)
 
+    players = relationship("LineupPlayer", backref="lineup", lazy="joined")
+
 
 class LineupPlayer(Base):
     __tablename__ = "lineup_players"
     id = Column(String, primary_key=True, default=lambda: str(uuid.uuid4()))
     lineup_id = Column(String, ForeignKey("lineups.lineup_id"), nullable=False)
     player_id = Column(String, ForeignKey("players.player_id"), nullable=False)
+    team_id = Column(String, ForeignKey("teams.team_id"), nullable=False)
     position = Column(String)
     grid_position = Column(String)
     number = Column(Integer)

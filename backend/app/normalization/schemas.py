@@ -20,6 +20,7 @@ class Fixture(BaseModel):
     provider_fixture_id: str
     provider: str
     competition_id: str
+    provider_competition_id: str
     competition_name: str
     season: str
     home_team_id: str
@@ -78,6 +79,7 @@ class LineupPlayer(BaseModel):
 
 
 class Lineup(BaseModel):
+    lineup_id: str
     fixture_id: str
     team_id: str
     formation: Optional[str] = None
@@ -254,6 +256,8 @@ class FeatureSnapshot(BaseModel):
     away_corners_10m: Optional[int] = None
     home_player_impact: Optional[float] = None
     away_player_impact: Optional[float] = None
+    player_data_coverage: float = 0.0
+    team_data_coverage: float = 0.0
     created_at: datetime = Field(default_factory=datetime.utcnow)
 
 

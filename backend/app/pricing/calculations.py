@@ -78,11 +78,24 @@ def find_best_odds(odds_snapshots: List[OddsSnapshot]) -> Optional[OddsSnapshot]
     return best_overall
 
 
-def is_odds_fresh(odds_timestamp: datetime, max_age_seconds: int = 30) -> bool:
-    """Check if odds are within freshness threshold."""
+def is_odds_fresh(odds_timestamp: datetime, max_age_seconds: int = 30, replay_mode: bool = False) -> bool:
+    """Check if odds are within freshness threshold.
+    
+    Args:
+        odds_timestamp: The timestamp of the odds
+        max_age_seconds: Maximum age in seconds for production data
+        replay_mode: If True, uses a more lenient threshold for replay/demo data
+    """
     if not odds_timestamp:
         return False
-    age = (datetime.now(timezone.utc) - odds_timestamp).total_seconds()
+    now = datetime.now(timezone.utc)
+    # Ensure both datetimes are timezone-aware
+    if odds_timestamp.tzinfo is None:
+        odds_timestamp = odds_timestamp.replace(tzinfo=timezone.utc)
+    age = (now - odds_timestamp).total_seconds()
+    if replay_mode:
+        # For replay/demo data, be more lenient (5 minutes)
+        return age <= max(300, max_age_seconds)
     return age <= max_age_seconds
 
 

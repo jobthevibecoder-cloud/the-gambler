@@ -125,8 +125,8 @@ class PredictionService:
         
         prediction = apply_pricing_to_prediction(prediction, odds_snapshots)
         
-        # 6. Apply signal gate
-        signal_decision = self.signal_gate.evaluate(prediction, features, odds_snapshots)
+        # 6. Apply signal gate (replay_mode=True for demo data)
+        signal_decision = self.signal_gate.evaluate(prediction, features, odds_snapshots, replay_mode=True)
         
         # Update prediction with signal
         prediction.signal_status = signal_decision.signal_status.value
@@ -204,6 +204,7 @@ class PredictionService:
             team_data_coverage=prediction.team_data_coverage,
         )
         session.add(db_prediction)
+        session.flush()
         
         # 9. Persist signal decision
         db_signal = DBSignalDecision(
