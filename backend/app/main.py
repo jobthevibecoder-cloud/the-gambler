@@ -7,6 +7,9 @@ import sys
 
 from app.config import get_settings
 from app.api import fixtures, predictions, signals, health, ledger, model
+from app.services.prediction import create_prediction_service
+from app.models.registry import initialize_models
+from app.providers.factory import close_providers
 
 
 @asynccontextmanager
@@ -22,9 +25,25 @@ async def lifespan(app: FastAPI):
     logger.info(f"Starting Probabilitz API in {settings.app_env} mode")
     logger.info(f"Football data provider: {settings.football_data_provider}")
     logger.info(f"Odds provider: {settings.odds_provider}")
+    
+    # Initialize database
+    from app.storage.database import init_db
+    init_db()
+    logger.info("Database initialized")
+    
+    # Initialize models
+    initialize_models()
+    logger.info("Models initialized")
+    
+    # Start prediction service (background task)
+    # prediction_service = create_prediction_service()
+    # asyncio.create_task(prediction_service.generate_predictions_for_live_fixtures())
+    
     yield
     # Shutdown
     logger.info("Shutting down Probabilitz API")
+    await close_providers()
+    logger.info("Providers closed")
 
 
 def create_app() -> FastAPI:
