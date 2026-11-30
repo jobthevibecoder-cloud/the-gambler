@@ -6,7 +6,7 @@ import logging
 import sys
 
 from app.config import get_settings
-from app.api import fixtures, predictions, signals, health, ledger, model
+from app.api import fixtures, predictions, signals, health, ledger, model, replay
 from app.services.prediction import create_prediction_service
 from app.models.registry import initialize_models
 from app.providers.factory import close_providers
@@ -74,6 +74,7 @@ def create_app() -> FastAPI:
     app.include_router(signals.router, prefix="/api/v1", tags=["signals"])
     app.include_router(ledger.router, prefix="/api/v1", tags=["ledger"])
     app.include_router(model.router, prefix="/api/v1", tags=["model"])
+    app.include_router(replay.router, prefix="/api/v1", tags=["replay"])
 
     return app
 
