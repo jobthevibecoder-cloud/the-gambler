@@ -1,0 +1,55 @@
+:root { --bg:#0b0e13; --panel:#141922; --card:#181e29; --line:#262e3b; --text:#e8eef6; --muted:#8a96a8; --h:#3b82f6; --d:#6b7280; --a:#f59e0b; --green:#22c55e; --red:#ef4444; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 system-ui, sans-serif; }
+.wrap { max-width:1200px; margin:0 auto; padding:20px 16px 80px; }
+header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:18px; }
+h1 { margin:0; font-size:22px; }
+h2 { font-size:15px; margin:0 0 10px; }
+input, button { font:inherit; }
+input[type=date], input[type=number] { background:var(--card); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:6px 10px; }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-bottom:18px; }
+.stat { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; }
+.stat small { color:var(--muted); text-transform:uppercase; letter-spacing:.05em; font-size:11px; }
+.stat b { display:block; font-size:24px; font-variant-numeric:tabular-nums; }
+.stat.bal b { color:var(--green); }
+.stat .up { animation:pop .8s; }
+@keyframes pop { 0%{transform:scale(1.15);color:#86efac} 100%{transform:scale(1)} }
+.layout { display:grid; grid-template-columns:1fr 320px; gap:18px; align-items:start; }
+@media (max-width:900px) { .layout { grid-template-columns:1fr; } }
+.tabs { display:flex; gap:8px; margin-bottom:14px; flex-wrap:wrap; }
+.tab { background:var(--panel); border:1px solid var(--line); color:var(--muted); padding:6px 14px; border-radius:20px; cursor:pointer; }
+.tab.on { background:var(--h); color:#fff; border-color:var(--h); }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; margin-bottom:12px; }
+.top { display:flex; justify-content:space-between; color:var(--muted); font-size:12px; gap:8px; }
+.teams { display:flex; justify-content:space-between; align-items:center; font-weight:600; margin:8px 0 10px; gap:8px; }
+.score { font-variant-numeric:tabular-nums; background:var(--line); padding:2px 10px; border-radius:6px; }
+.timer { color:#93c5fd; font-variant-numeric:tabular-nums; }
+.live { color:var(--green); font-weight:700; }
+.label { font-size:11px; color:var(--muted); margin:10px 0 4px; text-transform:uppercase; letter-spacing:.05em; }
+.bar { display:flex; height:9px; border-radius:6px; overflow:hidden; background:var(--line); }
+.bar i:nth-child(1){background:var(--h)} .bar i:nth-child(2){background:var(--d)} .bar i:nth-child(3){background:var(--a)}
+.legend { display:flex; justify-content:space-between; font-size:12px; margin-top:3px; }
+.muted { color:var(--muted); font-size:13px; }
+.odds { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:12px; }
+.odd { background:var(--panel); border:1px solid var(--line); color:var(--text); border-radius:8px; padding:6px; cursor:pointer; text-align:center; }
+.odd small { display:block; color:var(--muted); font-size:11px; }
+.odd.pred { border-color:var(--h); }
+.odd.sel { background:var(--green); border-color:var(--green); color:#04210f; }
+.odd.sel small { color:#04210f; }
+.odd:disabled { opacity:.45; cursor:not-allowed; }
+.tag { font-size:11px; padding:1px 8px; border-radius:10px; }
+.tag.won { background:#14532d; color:#86efac; } .tag.lost { background:#7f1d1d; color:#fca5a5; } .tag.open { background:#1e3a5f; color:#93c5fd; }
+details { margin-top:10px; border-top:1px solid var(--line); padding-top:8px; }
+summary { cursor:pointer; color:var(--muted); }
+.cols { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:8px; }
+@media (max-width:640px) { .cols { grid-template-columns:1fr; } }
+.player { font-size:13px; margin:6px 0; }
+.slip { position:sticky; top:12px; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; }
+.leg { display:flex; justify-content:space-between; gap:8px; border-bottom:1px solid var(--line); padding:8px 0; font-size:13px; }
+.leg button { background:none; border:0; color:var(--red); cursor:pointer; }
+.row { display:flex; justify-content:space-between; margin:8px 0; align-items:center; gap:8px; }
+.place { width:100%; background:var(--green); color:#04210f; border:0; font-weight:700; border-radius:8px; padding:10px; cursor:pointer; }
+.place:disabled { opacity:.5; cursor:not-allowed; }
+.err { color:var(--red); font-size:13px; margin-top:6px; }
+.mybets { margin-top:20px; }
+.bet { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px; margin-bottom:10px; font-size:13px; }
