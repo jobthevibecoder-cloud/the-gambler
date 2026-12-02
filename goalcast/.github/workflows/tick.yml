@@ -1,4 +1,4 @@
-name: tick
+﻿name: tick
 on:
   schedule:
     - cron: "*/5 * * * *"
@@ -7,4 +7,4 @@ jobs:
   tick:
     runs-on: ubuntu-latest
     steps:
-      - run: curl -fsS --max-time 290 "https://YOUR-APP.vercel.app/api/tick"
+      - run: curl -fsS --max-time 290 "https://goalcast-sand.vercel.app/api/tick"
