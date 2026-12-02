@@ -85,7 +85,7 @@ class IngestionService:
             except Exception as e:
                 print(f"Error ingesting data for {fixture.fixture_id}: {e}")
 
-        # 4. Fetch and store odds
+        # 4. Fetch and store odds (pre-match for free tier)
         await self._ingest_odds(fixture_ids)
 
     async def _upsert_fixture(self, session, fixture: SchemaFixture):
@@ -321,8 +321,13 @@ class IngestionService:
                 session.add(db_player)
 
     async def _ingest_odds(self, fixture_ids: List[str]):
-        """Ingest odds for fixtures."""
-        odds_snapshots = await self.odds_provider.get_live_odds(fixture_ids)
+        """Ingest odds for fixtures (pre-match for free tier)."""
+        # Try pre-match odds first (free tier), fallback to live odds
+        odds_snapshots = []
+        if hasattr(self.odds_provider, 'get_pre_match_odds'):
+            odds_snapshots = await self.odds_provider.get_pre_match_odds(fixture_ids)
+        else:
+            odds_snapshots = await self.odds_provider.get_live_odds(fixture_ids)
         
         with get_db_session() as session:
             for odds in odds_snapshots:

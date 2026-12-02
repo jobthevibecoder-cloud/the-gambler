@@ -1,0 +1,43 @@
+{
+  "starting_balance": 30.0,
+  "total_bets": 2,
+  "total_stake": 3.76,
+  "remaining_balance": 26.240000000000002,
+  "timestamp": "2026-12-01T14:13:08.945565",
+  "bets": [
+    {
+      "fixture_id": "Coventry City_Ipswich_2026-12-01 23:00:00",
+      "date": "2026-12-01",
+      "competition": "ENG_1",
+      "home_team": "Coventry City",
+      "away_team": "Ipswich",
+      "kickoff": "2026-12-01 23:00:00",
+      "home_pct": 87.9,
+      "away_pct": 12.1,
+      "prediction": "home",
+      "betika_home_odds": 2.55,
+      "betika_draw_odds": 3.55,
+      "betika_away_odds": 2.85,
+      "stake": 1.88,
+      "market_odds": 2.55,
+      "edge_pct": 48.7
+    },
+    {
+      "fixture_id": "Inter Milan_Genoa_2026-12-01 23:00:00",
+      "date": "2026-12-01",
+      "competition": "ITA_1",
+      "home_team": "Inter Milan",
+      "away_team": "Genoa",
+      "kickoff": "2026-12-01 23:00:00",
+      "home_pct": 100.0,
+      "away_pct": 0.0,
+      "prediction": "home",
+      "betika_home_odds": 1.24,
+      "betika_draw_odds": 6.4,
+      "betika_away_odds": 12.0,
+      "stake": 1.88,
+      "market_odds": 1.24,
+      "edge_pct": 19.3
+    }
+  ]
+}

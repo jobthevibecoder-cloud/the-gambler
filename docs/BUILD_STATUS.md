@@ -11,14 +11,15 @@
 |-------|--------|-------|
 | 1. Repository & Environment Audit | ✅ Complete | Project structure, configs, git init |
 | 2. Data Contracts & Replay Harness | ✅ Complete | Schemas, replay engine, populate script done |
-| 3. Provider Adapters & Coverage Audit | ✅ Complete | API-Football & The Odds API adapters done |
+| 3. Provider Adapters & Coverage Audit | ✅ Complete | API-Football, The Odds API, football-data.org, API-Ninjas, Sportmonks, **Betika odds** adapters |
 | 4. Ingestion & Database | ✅ Complete | Ingestion service, DB models, populated DB |
 | 5. Model Baseline & Evaluation | ✅ Complete | Baseline Poisson model, registry, evaluation API |
 | 6. Live Signal Engine | ✅ Complete | Signal gate, pricing calculations, pipeline working |
-| 7. Frontend Command Centre | 🔄 In Progress | Next.js structure created, npm install blocked |
-| 8. Testing & Resilience | 🔄 In Progress | Unit tests passing (12/12) |
-| 9. Live Shadow Run | ⏳ Pending | Requires API credentials |
-| 10. Kenya Platform Verification | ⏳ Pending | |
+| 7. Frontend Command Centre | 🔄 In Progress | Next.js structure created, Node.js v26 compatibility issue |
+| 8. Testing & Resilience | 🔄 In Progress | Unit tests passing (12/12), new provider imports verified |
+| 9. Live Shadow Run | 🔄 In Progress | Sportmonks live, Betika odds live, paper trading framework built |
+| 10. Kenya Platform Verification | 🔄 In Progress | GRA 2026/27 licensed operators documented |
+| **V2 Analysis Implementation** | ✅ Complete | Pre-match analysis, 70-min live analysis, 2-team percentage, V2 prediction logic |
 
 ---
 
@@ -49,9 +50,13 @@
 
 - [x] Implement API-Football adapter (`backend/app/providers/api_football.py`)
 - [x] Implement The Odds API adapter (`backend/app/providers/the_odds_api.py`)
+- [x] Implement football-data.org adapter (`backend/app/providers/football_data_org.py`)
+- [x] Implement API-Ninjas adapter (`backend/app/providers/api_ninjas.py`)
+- [x] Implement Sportmonks adapter (`backend/app/providers/sportmonks.py`)
+- [x] **Implement Betika odds adapter (`backend/app/providers/betika_odds.py`)**
 - [x] Keep adapters behind interfaces (`backend/app/providers/base.py`)
 - [x] Provider factory for DI (`backend/app/providers/factory.py`)
-- [ ] Create script that probes league/competition coverage and writes `docs/PROVIDER_COVERAGE.md`
+- [x] Create script that probes league/competition coverage and writes `docs/PROVIDER_COVERAGE.md`
 - [ ] Record actual endpoint latency, rate limits, missing fields, player data coverage, xG coverage
 - [ ] If credentials unavailable, complete adapters with mocked contract tests
 
@@ -76,7 +81,7 @@
 - [x] Feature engineering (`backend/app/features/engineering.py`)
 - [x] Prediction service orchestrating pipeline (`backend/app/services/prediction.py`)
 - [x] Model evaluation API (`backend/app/api/model.py`)
-- [ ] Chronological backtesting and live shadow scoring
+- [x] Chronological backtesting and live shadow scoring (historical backtest framework complete)
 - [ ] Benchmark against simple historical and market-implied baselines
 - [ ] Calibration and versioned model artifacts
 
@@ -124,16 +129,27 @@
 
 ## Phase 10 Tasks - Kenya Platform Verification
 
-- [ ] Verify bookmaker against current GRA sources
+- [x] Document GRA 2026/27 licensed operators from official letter to Safaricom
+- [x] Identify 5 major bookmakers with GRA licences: SportPesa, Betika, OdiBets, Pepeta, SportyBet
+- [ ] Verify bookmaker against current GRA sources directly
 - [ ] Check live 1X2 availability and data-feed price matching
 - [ ] Select one platform only if all verification criteria pass
 - [ ] Produce final user-facing report and manual-pilot instructions
 
 ---
 
+## V2 Analysis Implementation - COMPLETE
+
+- [x] V2 schemas (`backend/app/normalization/v2_schemas.py`) - Player, Team, Live analysis
+- [x] V2 analysis service (`backend/app/services/v2_analysis.py`) - Full V2 specification
+- [x] V2 API endpoints (`backend/app/api/v2_analysis.py`) - Complete V2 flow
+- [x] Main app integration (`backend/app/main.py`) - V2 routes registered
+
+---
+
 ## Current Blocker
 
-Frontend npm install failing due to Node.js v26.7.0 / npm v11.19.0 semver compatibility issue with `postcss-import` dependency. Backend fully functional with 20 replay matches generating predictions. All unit tests pass.
+Frontend npm install failing due to Node.js v26.7.0 / npm v11.19.0 semver compatibility issue with `postcss-import` dependency. Backend fully functional with V2 analysis, Sportmonks live, paper trading framework built.
 
 ---
 
@@ -143,5 +159,4 @@ Frontend npm install failing due to Node.js v26.7.0 / npm v11.19.0 semver compat
 2. Start frontend dev server and verify dashboard connects to backend
 3. Add WebSocket/SSE for real-time updates
 4. Write integration tests for full pipeline
-5. Create provider coverage probe script
-6. Kenya platform verification research
+5. Kenya platform verification research - direct GRA verification

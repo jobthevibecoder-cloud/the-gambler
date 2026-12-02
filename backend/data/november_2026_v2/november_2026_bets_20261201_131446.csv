@@ -1,0 +1,2 @@
+date,fixture_id,competition,home_team,away_team,score,minute,home_pct,away_pct,prediction,actual,betika_home_odds,betika_draw_odds,betika_away_odds,stake,return_amt,pnl,won,balance_after
+2026-11-08,ITA_1_11_Genoa_Milan,SA,Genoa,Milan,1-2,70,21.0,79.0,away,away,1.24,6.4,11.0,1.88,20.68,18.8,True,48.8

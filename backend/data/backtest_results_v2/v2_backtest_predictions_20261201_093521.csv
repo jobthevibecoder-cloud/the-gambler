@@ -1,0 +1,815 @@
+fixture_id,competition,date,home_team,away_team,score,minute,home_pct,away_pct,prediction,actual,correct,brier_score,log_loss
+ENG_1_1_Arsenal_Coventry,PL,2026-08-21,Arsenal,Coventry,3-0,70,63.0,37.0,home,home,True,0.27386726966528363,0.46210760455623223
+ENG_1_1_Hull_Man Utd,PL,2026-08-22,Hull,Man Utd,2-0,70,63.1,36.9,home,home,True,0.2730564217125021,0.461237747157261
+ENG_1_1_Everton_Crystal Palace,PL,2026-08-22,Everton,Crystal Palace,2-0,70,62.1,37.9,home,home,True,0.28728741805886565,0.47642995213865985
+ENG_1_1_Ipswich_Sunderland,PL,2026-08-22,Ipswich,Sunderland,2-1,70,63.5,36.5,home,home,True,0.26644776127395275,0.4541278653250761
+ENG_1_1_Nott'm Forest_Leeds,PL,2026-08-22,Nott'm Forest,Leeds,0-1,70,10.9,89.1,away,away,True,0.023609279186691468,0.11501716725600401
+ENG_1_1_Brentford_Spurs,PL,2026-08-22,Brentford,Spurs,3-0,70,62.1,37.9,home,home,True,0.2871150103128297,0.4762468093682809
+ENG_1_1_Brighton_Aston Villa,PL,2026-08-23,Brighton,Aston Villa,4-0,70,62.7,37.3,home,home,True,0.2783248041873342,0.4668801479760448
+ENG_1_1_Man City_Bournemouth,PL,2026-08-23,Man City,Bournemouth,2-1,70,63.4,36.6,home,home,True,0.2680382036484642,0.4558422873021393
+ENG_1_1_Newcastle_Liverpool,PL,2026-08-23,Newcastle,Liverpool,2-2,70,63.6,36.4,home,draw,False,0.03679117783329576,0.6931471805599453
+ENG_1_1_Fulham_Chelsea,PL,2026-08-24,Fulham,Chelsea,2-3,70,63.0,37.0,home,away,False,0.7928918376880326,0.9932784638548622
+ENG_1_2_Crystal Palace_Man City,PL,2026-08-28,Crystal Palace,Man City,1-4,70,62.6,37.4,home,away,False,0.7830003813724601,0.9826970250573265
+ENG_1_2_Liverpool_Nott'm Forest,PL,2026-08-29,Liverpool,Nott'm Forest,2-2,70,62.6,37.4,home,draw,False,0.031723266107958316,0.6931471805599453
+ENG_1_2_Bournemouth_Everton,PL,2026-08-29,Bournemouth,Everton,1-1,70,62.8,37.2,home,draw,False,0.03287296789424695,0.6931471805599453
+ENG_1_2_Coventry_Hull,PL,2026-08-29,Coventry,Hull,0-1,70,62.8,37.2,home,away,False,0.787788557770436,0.9878135157280793
+ENG_1_2_Spurs_Newcastle,PL,2026-08-29,Spurs,Newcastle,0-2,70,63.0,37.0,home,away,False,0.7943169597768807,0.9948067767276656
+ENG_1_2_Chelsea_Brighton,PL,2026-08-30,Chelsea,Brighton,4-3,70,63.0,37.0,home,home,True,0.27376710269781407,0.4620001767672622
+ENG_1_2_Leeds_Brentford,PL,2026-08-30,Leeds,Brentford,1-1,70,63.7,36.3,home,draw,False,0.03731057627216004,0.6931471805599453
+ENG_1_2_Sunderland_Fulham,PL,2026-08-30,Sunderland,Fulham,1-0,70,62.9,37.1,home,home,True,0.2759769875155107,0.4643683774898879
+ENG_1_2_Man Utd_Ipswich,PL,2026-08-30,Man Utd,Ipswich,5-2,70,62.6,37.4,home,home,True,0.2803290755842408,0.4690209873742791
+ENG_1_2_Aston Villa_Arsenal,PL,2026-08-31,Aston Villa,Arsenal,0-1,70,62.1,37.9,home,away,False,0.7714112740158949,0.9703563933512905
+ENG_1_3_Ipswich_Liverpool,PL,2026-09-04,Ipswich,Liverpool,0-2,70,62.9,37.1,home,away,False,0.7920884057779999,0.9924172807376137
+ENG_1_3_Newcastle_Bournemouth,PL,2026-09-05,Newcastle,Bournemouth,2-2,70,62.6,37.4,home,draw,False,0.03153603347861277,0.6931471805599453
+ENG_1_3_Brentford_Sunderland,PL,2026-09-05,Brentford,Sunderland,1-1,70,63.4,36.6,home,draw,False,0.035675665251906366,0.6931471805599453
+ENG_1_3_Brighton_Leeds,PL,2026-09-05,Brighton,Leeds,1-1,70,63.8,36.2,home,draw,False,0.03788123082936349,0.6931471805599453
+ENG_1_3_Fulham_Crystal Palace,PL,2026-09-05,Fulham,Crystal Palace,2-3,70,62.8,37.2,home,away,False,0.7891650147531187,0.9892863197803609
+ENG_1_3_Man City_Coventry,PL,2026-09-05,Man City,Coventry,1-0,70,95.9,4.1,home,home,True,0.0033092405933119653,0.041527476841834214
+ENG_1_3_Nott'm Forest_Spurs,PL,2026-09-05,Nott'm Forest,Spurs,0-0,70,62.2,37.8,home,draw,False,0.029559967361676064,0.6931471805599453
+ENG_1_3_Hull_Aston Villa,PL,2026-09-05,Hull,Aston Villa,0-0,70,63.9,36.1,home,draw,False,0.03871546732173457,0.6931471805599453
+ENG_1_3_Everton_Man Utd,PL,2026-09-06,Everton,Man Utd,2-2,70,62.3,37.7,home,draw,False,0.030078636605381535,0.6931471805599453
+ENG_1_3_Arsenal_Chelsea,PL,2026-09-06,Arsenal,Chelsea,2-1,70,61.9,38.1,home,home,True,0.2904332665429117,0.47976794951858903
+ENG_1_4_Aston Villa_Nott'm Forest,PL,2026-09-12,Aston Villa,Nott'm Forest,1-2,70,63.0,37.0,home,away,False,0.7927688978746359,0.9931466672707527
+ENG_1_4_Bournemouth_Brentford,PL,2026-09-12,Bournemouth,Brentford,2-2,70,63.2,36.8,home,draw,False,0.034663984117446686,0.6931471805599453
+ENG_1_4_Chelsea_Hull,PL,2026-09-12,Chelsea,Hull,2-2,70,62.1,37.9,home,draw,False,0.029256371172861676,0.6931471805599453
+ENG_1_4_Crystal Palace_Ipswich,PL,2026-09-12,Crystal Palace,Ipswich,2-3,70,63.4,36.6,home,away,False,0.8031883998826534,1.0043424802842003
+ENG_1_4_Liverpool_Fulham,PL,2026-09-12,Liverpool,Fulham,0-0,70,62.8,37.2,home,draw,False,0.03279310455577421,0.6931471805599453
+ENG_1_4_Spurs_Everton,PL,2026-09-12,Spurs,Everton,0-0,70,62.1,37.9,home,draw,False,0.029243234630751257,0.6931471805599453
+ENG_1_4_Sunderland_Arsenal,PL,2026-09-12,Sunderland,Arsenal,0-2,70,62.1,37.9,home,away,False,0.7706740626831333,0.9695733997610383
+ENG_1_4_Coventry_Brighton,PL,2026-09-13,Coventry,Brighton,0-5,70,62.8,37.2,home,away,False,0.7881171159658631,0.9881649915704592
+ENG_1_4_Man Utd_Man City,PL,2026-09-13,Man Utd,Man City,0-1,70,62.3,37.7,home,away,False,0.7754171274698806,0.9746152129787754
+ENG_1_4_Leeds_Newcastle,PL,2026-09-14,Leeds,Newcastle,4-1,70,61.9,38.1,home,home,True,0.2895682180908502,0.47885076355607015
+ENG_1_5_Brentford_Chelsea,PL,2026-09-18,Brentford,Chelsea,3-0,70,63.4,36.6,home,home,True,0.267691861550077,0.45546913076120094
+ENG_1_5_Spurs_Aston Villa,PL,2026-09-19,Spurs,Aston Villa,2-3,70,63.0,37.0,home,away,False,0.7930121625459892,0.993407464024857
+ENG_1_5_Brighton_Arsenal,PL,2026-09-19,Brighton,Arsenal,3-0,70,63.6,36.4,home,home,True,0.2646714738506307,0.4522105362678872
+ENG_1_5_Everton_Ipswich,PL,2026-09-19,Everton,Ipswich,1-0,70,63.2,36.8,home,home,True,0.27146917741052723,0.4595334396315724
+ENG_1_5_Newcastle_Hull,PL,2026-09-19,Newcastle,Hull,2-1,70,63.1,36.9,home,home,True,0.2730297520523647,0.4612091275487248
+ENG_1_5_Nott'm Forest_Coventry,PL,2026-09-19,Nott'm Forest,Coventry,0-1,70,63.3,36.7,home,away,False,0.8012747347232013,1.002282305253466
+ENG_1_5_Bournemouth_Liverpool,PL,2026-09-20,Bournemouth,Liverpool,0-1,70,62.0,38.0,home,away,False,0.7687270084402646,0.9675065745791693
+ENG_1_5_Leeds_Crystal Palace,PL,2026-09-20,Leeds,Crystal Palace,0-0,70,62.6,37.4,home,draw,False,0.03168961146361157,0.6931471805599453
+ENG_1_5_Man City_Sunderland,PL,2026-09-20,Man City,Sunderland,5-3,70,63.6,36.4,home,home,True,0.26539562051140464,0.4529925124929044
+ENG_1_5_Fulham_Man Utd,PL,2026-09-20,Fulham,Man Utd,1-1,70,63.3,36.7,home,draw,False,0.035343996338453185,0.6931471805599453
+ENG_1_6_Arsenal_Leeds,PL,2026-10-10,Arsenal,Leeds,2-1,70,62.9,37.1,home,home,True,0.2753964543999349,0.46374663328211596
+ENG_1_6_Aston Villa_Brentford,PL,2026-10-10,Aston Villa,Brentford,2-2,70,62.7,37.3,home,draw,False,0.032127704906670905,0.6931471805599453
+ENG_1_6_Chelsea_Bournemouth,PL,2026-10-10,Chelsea,Bournemouth,5-1,70,63.1,36.9,home,home,True,0.2729077334061092,0.46107818014390267
+ENG_1_6_Ipswich_Fulham,PL,2026-10-10,Ipswich,Fulham,2-1,70,63.2,36.8,home,home,True,0.27051196284525847,0.458504625789707
+ENG_1_6_Sunderland_Brighton,PL,2026-10-10,Sunderland,Brighton,0-2,70,61.8,38.2,home,away,False,0.7633487101498363,0.9618059852554718
+ENG_1_6_Man Utd_Spurs,PL,2026-10-10,Man Utd,Spurs,1-1,70,62.5,37.5,home,draw,False,0.03146928775651233,0.6931471805599453
+ENG_1_6_Crystal Palace_Nott'm Forest,PL,2026-10-11,Crystal Palace,Nott'm Forest,3-1,70,62.9,37.1,home,home,True,0.275999521659383,0.4643925058959322
+ENG_1_6_Hull_Everton,PL,2026-10-11,Hull,Everton,2-2,70,63.0,37.0,home,draw,False,0.033984527283623334,0.6931471805599453
+ENG_1_6_Liverpool_Man City,PL,2026-10-11,Liverpool,Man City,0-3,70,62.6,37.4,home,away,False,0.7834651974920336,0.9831932497900431
+ENG_1_6_Coventry_Newcastle,PL,2026-10-12,Coventry,Newcastle,4-1,70,62.7,37.3,home,home,True,0.27799295102154875,0.4665253828171514
+ENG_1_7_Everton_Chelsea,PL,2026-10-17,Everton,Chelsea,0-2,70,62.9,37.1,home,away,False,0.7919015605111549,0.9922170486105191
+ENG_1_7_Brentford_Liverpool,PL,2026-10-17,Brentford,Liverpool,1-2,70,63.6,36.4,home,away,False,0.8091897057743996,1.01081492256166
+ENG_1_7_Fulham_Hull,PL,2026-10-17,Fulham,Hull,1-0,70,62.7,37.3,home,home,True,0.2777124337592396,0.4662254309487767
+ENG_1_7_Man City_Ipswich,PL,2026-10-17,Man City,Ipswich,3-2,70,62.8,37.2,home,home,True,0.2763183482485438,0.4647338459317974
+ENG_1_7_Newcastle_Aston Villa,PL,2026-10-17,Newcastle,Aston Villa,0-1,70,10.9,89.1,away,away,True,0.023601708235849617,0.11499762179280897
+ENG_1_7_Bournemouth_Sunderland,PL,2026-10-18,Bournemouth,Sunderland,2-0,70,62.4,37.6,home,home,True,0.282407210722509,0.4712374811374883
+ENG_1_7_Brighton_Crystal Palace,PL,2026-10-18,Brighton,Crystal Palace,5-0,70,62.3,37.7,home,home,True,0.284826197163092,0.4738134381103776
+ENG_1_7_Leeds_Man Utd,PL,2026-10-18,Leeds,Man Utd,1-1,70,62.7,37.3,home,draw,False,0.032025558558261794,0.6931471805599453
+ENG_1_7_Nott'm Forest_Arsenal,PL,2026-10-18,Nott'm Forest,Arsenal,0-1,70,62.6,37.4,home,away,False,0.7845440731860414,0.9843454095240157
+ENG_1_7_Spurs_Coventry,PL,2026-10-19,Spurs,Coventry,3-1,70,63.4,36.6,home,home,True,0.2681101439652588,0.4559197845863554
+ENG_1_8_Ipswich_Nott'm Forest,PL,2026-10-23,Ipswich,Nott'm Forest,1-1,70,62.9,37.1,home,draw,False,0.03327314528665109,0.6931471805599453
+ENG_1_8_Aston Villa_Man City,PL,2026-10-24,Aston Villa,Man City,2-1,70,62.8,37.2,home,home,True,0.27680141518577667,0.46525087073969495
+ENG_1_8_Arsenal_Everton,PL,2026-10-24,Arsenal,Everton,2-0,70,63.6,36.4,home,home,True,0.26562401878306857,0.4532390558012791
+ENG_1_8_Coventry_Fulham,PL,2026-10-24,Coventry,Fulham,0-1,70,62.6,37.4,home,away,False,0.7847482579071801,0.9845635239859255
+ENG_1_8_Chelsea_Spurs,PL,2026-10-24,Chelsea,Spurs,0-2,70,62.9,37.1,home,away,False,0.7913308354544444,0.9916055348823073
+ENG_1_8_Crystal Palace_Newcastle,PL,2026-10-25,Crystal Palace,Newcastle,0-2,70,63.2,36.8,home,away,False,0.7980042924551146,0.9987655964829597
+ENG_1_8_Hull_Brentford,PL,2026-10-25,Hull,Brentford,1-1,70,62.6,37.4,home,draw,False,0.03191181987108332,0.6931471805599453
+ENG_1_8_Liverpool_Brighton,PL,2026-10-25,Liverpool,Brighton,2-0,70,62.9,37.1,home,home,True,0.2746577271608789,0.4629550762926443
+ENG_1_8_Man Utd_Bournemouth,PL,2026-10-25,Man Utd,Bournemouth,0-3,70,62.2,37.8,home,away,False,0.7747513238870458,0.973906871162613
+ENG_1_8_Sunderland_Leeds,PL,2026-10-25,Sunderland,Leeds,0-0,70,63.3,36.7,home,draw,False,0.03539205144896818,0.6931471805599453
+ENG_1_9_Chelsea_Man Utd,PL,2026-10-31,Chelsea,Man Utd,2-0,70,63.7,36.3,home,home,True,0.2631677994971219,0.45058531323976336
+ENG_1_9_Bournemouth_Leeds,PL,2026-10-31,Bournemouth,Leeds,2-0,70,62.0,38.0,home,home,True,0.28855221937536957,0.4777728539861386
+ENG_1_9_Brentford_Nott'm Forest,PL,2026-10-31,Brentford,Nott'm Forest,2-0,70,62.4,37.6,home,home,True,0.2831137323231444,0.47199029999069775
+ENG_1_9_Coventry_Sunderland,PL,2026-10-31,Coventry,Sunderland,3-1,70,62.0,38.0,home,home,True,0.28845872546875306,0.4776736260738395
+ENG_1_9_Hull_Ipswich,PL,2026-10-31,Hull,Ipswich,2-2,70,62.9,37.1,home,draw,False,0.03337436083283545,0.6931471805599453
+ENG_1_9_Man City_Brighton,PL,2026-10-31,Man City,Brighton,0-1,70,62.0,38.0,home,away,False,0.7683884031201496,0.9671473092591779
+ENG_1_9_Spurs_Crystal Palace,PL,2026-10-31,Spurs,Crystal Palace,2-0,70,99.7,0.3,home,home,True,1.5366525849165828e-05,0.00277571867809512
+ENG_1_9_Aston Villa_Fulham,PL,2026-10-31,Aston Villa,Fulham,1-1,70,62.4,37.6,home,draw,False,0.030969184695610837,0.6931471805599453
+ENG_1_9_Liverpool_Arsenal,PL,2026-11-01,Liverpool,Arsenal,0-1,70,62.7,37.3,home,away,False,0.7862881090730632,0.9862090451045753
+ENG_1_9_Newcastle_Everton,PL,2026-11-02,Newcastle,Everton,0-1,70,61.6,38.4,home,away,False,0.758119290708936,0.9562750552349891
+ENG_1_10_Everton_Coventry,PL,2026-11-06,Everton,Coventry,3-1,70,62.5,37.5,home,home,True,0.2809051870825471,0.46963578366380465
+ENG_1_10_Leeds_Spurs,PL,2026-11-07,Leeds,Spurs,1-0,70,63.6,36.4,home,home,True,0.2655047732531052,0.4531103424898515
+ENG_1_10_Arsenal_Hull,PL,2026-11-07,Arsenal,Hull,1-0,70,63.0,37.0,home,home,True,0.2740514409340252,0.46230510473516273
+ENG_1_10_Fulham_Newcastle,PL,2026-11-07,Fulham,Newcastle,1-1,70,63.1,36.9,home,draw,False,0.03436494937554145,0.6931471805599453
+ENG_1_10_Nott'm Forest_Man City,PL,2026-11-07,Nott'm Forest,Man City,3-1,70,61.9,38.1,home,home,True,0.2907276248090418,0.48007992925056725
+ENG_1_10_Brighton_Brentford,PL,2026-11-08,Brighton,Brentford,2-0,70,62.9,37.1,home,home,True,0.27599172694918717,0.46438415976542374
+ENG_1_10_Crystal Palace_Liverpool,PL,2026-11-08,Crystal Palace,Liverpool,1-3,70,63.1,36.9,home,away,False,0.7957471459388068,0.9963414912866043
+ENG_1_10_Ipswich_Bournemouth,PL,2026-11-08,Ipswich,Bournemouth,1-2,70,62.3,37.7,home,away,False,0.7753449872660131,0.9745384541888974
+ENG_1_10_Sunderland_Chelsea,PL,2026-11-08,Sunderland,Chelsea,1-0,70,63.1,36.9,home,home,True,0.2722262501904039,0.4603466058022325
+ENG_1_10_Man Utd_Aston Villa,PL,2026-11-08,Man Utd,Aston Villa,4-4,70,62.5,37.5,home,draw,False,0.031082615058542297,0.6931471805599453
+ENG_1_11_Man City_Fulham,PL,2026-11-21,Man City,Fulham,1-1,70,63.4,36.6,home,draw,False,0.03585992969721938,0.6931471805599453
+ENG_1_11_Aston Villa_Sunderland,PL,2026-11-21,Aston Villa,Sunderland,0-0,70,62.7,37.3,home,draw,False,0.03230753863014748,0.6931471805599453
+ENG_1_11_Bournemouth_Nott'm Forest,PL,2026-11-21,Bournemouth,Nott'm Forest,2-0,70,63.1,36.9,home,home,True,0.27177705542210007,0.4598641859272582
+ENG_1_11_Chelsea_Leeds,PL,2026-11-21,Chelsea,Leeds,1-4,70,62.2,37.8,home,away,False,0.7731725912090777,0.9722280608271703
+ENG_1_11_Coventry_Crystal Palace,PL,2026-11-21,Coventry,Crystal Palace,3-2,70,63.7,36.3,home,home,True,0.2635176107223951,0.4509635789530798
+ENG_1_11_Spurs_Ipswich,PL,2026-11-21,Spurs,Ipswich,2-0,70,61.7,38.3,home,home,True,0.29331078058973964,0.4828151402420516
+ENG_1_11_Newcastle_Arsenal,PL,2026-11-21,Newcastle,Arsenal,2-2,70,63.7,36.3,home,draw,False,0.0373267260314099,0.6931471805599453
+ENG_1_11_Hull_Brighton,PL,2026-11-22,Hull,Brighton,2-0,70,63.2,36.8,home,home,True,0.27083307752916136,0.45884984431873804
+ENG_1_11_Liverpool_Man Utd,PL,2026-11-22,Liverpool,Man Utd,4-0,70,62.4,37.6,home,home,True,0.28226989992751583,0.4710911291398834
+ENG_1_11_Brentford_Everton,PL,2026-11-23,Brentford,Everton,4-0,70,62.6,37.4,home,home,True,0.2794395380058985,0.46807122023362063
+ESP_1_1_Deportivo Alavés_Getafe CF,PD,2026-08-15,Deportivo Alavés,Getafe CF,3-0,70,62.8,37.2,home,home,True,0.27678434084306264,0.46523259927077926
+ESP_1_1_Sevilla FC_Rayo Vallecano,PD,2026-08-15,Sevilla FC,Rayo Vallecano,2-1,70,64.2,35.8,home,home,True,0.25653290498067083,0.4433898373291836
+ESP_1_1_R. Racing Club_Villarreal CF,PD,2026-08-16,R. Racing Club,Villarreal CF,2-2,70,62.9,37.1,home,draw,False,0.03308332297602929,0.6931471805599453
+ESP_1_1_RCD Espanyol de Barcelona_Levante UD,PD,2026-08-16,RCD Espanyol de Barcelona,Levante UD,3-0,70,63.1,36.9,home,home,True,0.27274767516866183,0.46090639119899846
+ESP_1_1_RC Deportivo_Elche CF,PD,2026-08-17,RC Deportivo,Elche CF,1-1,70,63.1,36.9,home,draw,False,0.034170497541997906,0.6931471805599453
+ESP_1_1_Atlético de Madrid_Málaga CF,PD,2026-08-19,Atlético de Madrid,Málaga CF,2-0,70,62.9,37.1,home,home,True,0.27601900130495105,0.4644133633771687
+ESP_1_2_Rayo Vallecano_Deportivo Alavés,PD,2026-08-20,Rayo Vallecano,Deportivo Alavés,1-1,70,62.6,37.4,home,draw,False,0.03172897173732178,0.6931471805599453
+ESP_1_2_Real Betis_Real Sociedad,PD,2026-08-21,Real Betis,Real Sociedad,1-0,70,96.1,3.9,home,home,True,0.0031079177058387975,0.04021830676589422
+ESP_1_2_Athletic Club_Sevilla FC,PD,2026-08-22,Athletic Club,Sevilla FC,1-3,70,62.8,37.2,home,away,False,0.7880162559213951,0.9880570909728353
+ESP_1_2_Valencia CF_Celta,PD,2026-08-22,Valencia CF,Celta,0-0,70,62.3,37.7,home,draw,False,0.03022935345158109,0.6931471805599453
+ESP_1_2_RCD Espanyol de Barcelona_Real Madrid,PD,2026-08-22,RCD Espanyol de Barcelona,Real Madrid,1-2,70,62.7,37.3,home,away,False,0.7850114026080527,0.9848446490724094
+ESP_1_2_Atlético de Madrid_Villarreal CF,PD,2026-08-23,Atlético de Madrid,Villarreal CF,2-2,70,62.0,38.0,home,draw,False,0.029005938868008747,0.6931471805599453
+ESP_1_2_Getafe CF_R. Racing Club,PD,2026-08-23,Getafe CF,R. Racing Club,1-0,70,62.7,37.3,home,home,True,0.27762661518469967,0.4661336544683126
+ESP_1_2_Elche CF_FC Barcelona,PD,2026-08-23,Elche CF,FC Barcelona,0-5,70,61.9,38.1,home,away,False,0.7661927877450345,0.9648189366309046
+ESP_1_2_CA Osasuna_Levante UD,PD,2026-08-24,CA Osasuna,Levante UD,0-0,70,63.1,36.9,home,draw,False,0.034445708316028764,0.6931471805599453
+ESP_1_2_Málaga CF_RC Deportivo,PD,2026-08-24,Málaga CF,RC Deportivo,1-1,70,63.7,36.3,home,draw,False,0.03771494672645933,0.6931471805599453
+ESP_1_1_Valencia CF_Real Betis,PD,2026-08-25,Valencia CF,Real Betis,0-1,70,62.9,37.1,home,away,False,0.791300821832782,0.9915733804894555
+ESP_1_1_Real Madrid_Real Sociedad,PD,2026-08-26,Real Madrid,Real Sociedad,4-1,70,63.3,36.7,home,home,True,0.26918891211986623,0.4570813561088666
+ESP_1_1_Celta_CA Osasuna,PD,2026-08-27,Celta,CA Osasuna,1-2,70,63.0,37.0,home,away,False,0.7940929845816511,0.9945665200030364
+ESP_1_1_FC Barcelona_Athletic Club,PD,2026-08-27,FC Barcelona,Athletic Club,2-0,70,62.6,37.4,home,home,True,0.28048337472421525,0.4691856722353044
+ESP_1_3_R. Racing Club_Elche CF,PD,2026-08-28,R. Racing Club,Elche CF,3-2,70,61.9,38.1,home,home,True,0.29025040808815744,0.47957411383577697
+ESP_1_3_Deportivo Alavés_Villarreal CF,PD,2026-08-28,Deportivo Alavés,Villarreal CF,1-0,70,63.0,37.0,home,home,True,0.2738344243956846,0.4620723793189701
+ESP_1_3_Levante UD_Real Betis,PD,2026-08-29,Levante UD,Real Betis,5-2,70,63.0,37.0,home,home,True,0.27384835040843203,0.4620873145167932
+ESP_1_3_Real Sociedad_RCD Espanyol de Barcelona,PD,2026-08-29,Real Sociedad,RCD Espanyol de Barcelona,2-1,70,63.1,36.9,home,home,True,0.27224726234282415,0.46036916808606504
+ESP_1_3_Sevilla FC_Atlético de Madrid,PD,2026-08-29,Sevilla FC,Atlético de Madrid,1-3,70,62.3,37.7,home,away,False,0.7769426849229675,0.9762389847534915
+ESP_1_3_Real Madrid_Málaga CF,PD,2026-08-30,Real Madrid,Málaga CF,4-0,70,62.0,38.0,home,home,True,0.2889250859481629,0.4781685266508072
+ESP_1_3_RC Deportivo_Valencia CF,PD,2026-08-30,RC Deportivo,Valencia CF,3-1,70,62.4,37.6,home,home,True,0.28257553426982307,0.4714168685983431
+ESP_1_3_Celta_Athletic Club,PD,2026-08-30,Celta,Athletic Club,0-2,70,62.6,37.4,home,away,False,0.7833280990323432,0.9830468770016975
+ESP_1_3_CA Osasuna_Getafe CF,PD,2026-08-31,CA Osasuna,Getafe CF,1-0,70,62.8,37.2,home,home,True,0.2760663910841309,0.4644641038769702
+ESP_1_3_FC Barcelona_Rayo Vallecano,PD,2026-08-31,FC Barcelona,Rayo Vallecano,5-2,70,62.9,37.1,home,home,True,0.27538678310818154,0.46373627316926597
+ESP_1_6_Real Sociedad_Celta,PD,2026-09-03,Real Sociedad,Celta,0-0,70,63.1,36.9,home,draw,False,0.03409983326950351,0.6931471805599453
+ESP_1_4_Real Betis_Real Madrid,PD,2026-09-04,Real Betis,Real Madrid,1-0,70,62.8,37.2,home,home,True,0.2766636698819054,0.4651034612066134
+ESP_1_4_Athletic Club_Atlético de Madrid,PD,2026-09-05,Athletic Club,Atlético de Madrid,3-0,70,63.0,37.0,home,home,True,0.27369056458318464,0.461918085153064
+ESP_1_4_Rayo Vallecano_R. Racing Club,PD,2026-09-05,Rayo Vallecano,R. Racing Club,3-2,70,62.9,37.1,home,home,True,0.2756523113230782,0.4640206861077465
+ESP_1_4_Villarreal CF_RC Deportivo,PD,2026-09-05,Villarreal CF,RC Deportivo,2-3,70,62.4,37.6,home,away,False,0.778341518014331,0.9777287908139303
+ESP_1_4_Valencia CF_FC Barcelona,PD,2026-09-06,Valencia CF,FC Barcelona,0-5,70,63.2,36.8,home,away,False,0.7983269379166616,0.9991123075738335
+ESP_1_4_Deportivo Alavés_CA Osasuna,PD,2026-09-06,Deportivo Alavés,CA Osasuna,5-2,70,63.0,37.0,home,home,True,0.2743380903546991,0.46261244524131
+ESP_1_4_Málaga CF_Levante UD,PD,2026-09-06,Málaga CF,Levante UD,0-0,70,62.9,37.1,home,draw,False,0.03335752453795765,0.6931471805599453
+ESP_1_4_RCD Espanyol de Barcelona_Sevilla FC,PD,2026-09-06,RCD Espanyol de Barcelona,Sevilla FC,1-1,70,63.3,36.7,home,draw,False,0.035176295362472625,0.6931471805599453
+ESP_1_4_Getafe CF_Celta,PD,2026-09-07,Getafe CF,Celta,1-1,70,62.2,37.8,home,draw,False,0.029956403046946058,0.6931471805599453
+ESP_1_4_Elche CF_Real Sociedad,PD,2026-09-07,Elche CF,Real Sociedad,2-3,70,63.7,36.3,home,away,False,0.811952368499788,1.0138004906569016
+ESP_1_5_Sevilla FC_Valencia CF,PD,2026-09-11,Sevilla FC,Valencia CF,1-0,70,96.1,3.9,home,home,True,0.003117864903072989,0.04028392956251975
+ESP_1_5_R. Racing Club_Deportivo Alavés,PD,2026-09-12,R. Racing Club,Deportivo Alavés,2-1,70,63.3,36.7,home,home,True,0.2688245167560664,0.4566891006060369
+ESP_1_5_CA Osasuna_RCD Espanyol de Barcelona,PD,2026-09-12,CA Osasuna,RCD Espanyol de Barcelona,0-2,70,62.7,37.3,home,away,False,0.7851827634343037,0.9850277359531424
+ESP_1_5_Athletic Club_Elche CF,PD,2026-09-12,Athletic Club,Elche CF,1-1,70,63.0,37.0,home,draw,False,0.033716451733309914,0.6931471805599453
+ESP_1_5_Real Madrid_Rayo Vallecano,PD,2026-09-12,Real Madrid,Rayo Vallecano,4-1,70,62.1,37.9,home,home,True,0.28766031977985984,0.4768259995026588
+ESP_1_5_Celta_Málaga CF,PD,2026-09-13,Celta,Málaga CF,1-1,70,62.4,37.6,home,draw,False,0.030608058037892776,0.6931471805599453
+ESP_1_5_Levante UD_FC Barcelona,PD,2026-09-13,Levante UD,FC Barcelona,2-4,70,63.0,37.0,home,away,False,0.7927519919964078,0.9931285440267136
+ESP_1_5_Getafe CF_RC Deportivo,PD,2026-09-13,Getafe CF,RC Deportivo,1-1,70,63.2,36.8,home,draw,False,0.03469005377574689,0.6931471805599453
+ESP_1_5_Real Sociedad_Atlético de Madrid,PD,2026-09-13,Real Sociedad,Atlético de Madrid,0-3,70,62.9,37.1,home,away,False,0.7918450085845596,0.9921564481679883
+ESP_1_5_Villarreal CF_Real Betis,PD,2026-09-14,Villarreal CF,Real Betis,1-2,70,62.8,37.2,home,away,False,0.7898794258356676,0.9900510859497916
+ESP_1_6_Rayo Vallecano_RCD Espanyol de Barcelona,PD,2026-09-15,Rayo Vallecano,RCD Espanyol de Barcelona,2-1,70,62.8,37.2,home,home,True,0.27641191690335987,0.4648340065193262
+ESP_1_6_Deportivo Alavés_Valencia CF,PD,2026-09-15,Deportivo Alavés,Valencia CF,0-1,70,63.1,36.9,home,away,False,0.7966423609370538,0.9973026321053335
+ESP_1_6_Elche CF_Real Madrid,PD,2026-09-15,Elche CF,Real Madrid,2-3,70,62.3,37.7,home,away,False,0.7769637632714534,0.9762614274082031
+ESP_1_6_Atlético de Madrid_CA Osasuna,PD,2026-09-16,Atlético de Madrid,CA Osasuna,4-0,70,64.1,35.9,home,home,True,0.2583611957116968,0.4453766187984467
+ESP_1_6_RC Deportivo_Sevilla FC,PD,2026-09-16,RC Deportivo,Sevilla FC,0-1,70,63.1,36.9,home,away,False,0.7973370782635673,0.9980487746951247
+ESP_1_6_FC Barcelona_R. Racing Club,PD,2026-09-16,FC Barcelona,R. Racing Club,7-2,70,62.6,37.4,home,home,True,0.2797413536960677,0.46839353960635105
+ESP_1_6_Real Betis_Getafe CF,PD,2026-09-17,Real Betis,Getafe CF,1-0,70,61.4,38.6,home,home,True,0.2972348893411074,0.48696153560164784
+ESP_1_6_Málaga CF_Villarreal CF,PD,2026-09-17,Málaga CF,Villarreal CF,1-3,70,62.8,37.2,home,away,False,0.7897521051028984,0.9899147735510433
+ESP_1_7_RCD Espanyol de Barcelona_Elche CF,PD,2026-09-18,RCD Espanyol de Barcelona,Elche CF,1-3,70,62.2,37.8,home,away,False,0.7726237490865395,0.9716446857027429
+ESP_1_7_CA Osasuna_Rayo Vallecano,PD,2026-09-19,CA Osasuna,Rayo Vallecano,1-1,70,62.5,37.5,home,draw,False,0.031374974666962596,0.6931471805599453
+ESP_1_7_Athletic Club_Deportivo Alavés,PD,2026-09-19,Athletic Club,Deportivo Alavés,0-0,70,63.5,36.5,home,draw,False,0.03623926709034414,0.6931471805599453
+ESP_1_7_Celta_R. Racing Club,PD,2026-09-19,Celta,R. Racing Club,5-0,70,63.8,36.2,home,home,True,0.2620827239753527,0.44941128455370544
+ESP_1_7_Sevilla FC_FC Barcelona,PD,2026-09-19,Sevilla FC,FC Barcelona,1-3,70,63.2,36.8,home,away,False,0.7976053931682218,0.9983370131736069
+ESP_1_7_Getafe CF_Málaga CF,PD,2026-09-20,Getafe CF,Málaga CF,1-0,70,63.8,36.2,home,home,True,0.2626473839059189,0.4500223652635203
+ESP_1_7_Atlético de Madrid_Real Madrid,PD,2026-09-20,Atlético de Madrid,Real Madrid,2-1,70,61.5,38.5,home,home,True,0.2957423233705818,0.48538564036267284
+ESP_1_7_RC Deportivo_Real Betis,PD,2026-09-20,RC Deportivo,Real Betis,1-1,70,62.2,37.8,home,draw,False,0.029956578181994938,0.6931471805599453
+ESP_1_7_Villarreal CF_Levante UD,PD,2026-09-20,Villarreal CF,Levante UD,3-1,70,63.1,36.9,home,home,True,0.2724589992162704,0.46059650527138873
+ESP_1_7_Valencia CF_Real Sociedad,PD,2026-09-20,Valencia CF,Real Sociedad,2-3,70,63.4,36.6,home,away,False,0.8042934563300166,1.0055329554298817
+ESP_1_8_Málaga CF_RCD Espanyol de Barcelona,PD,2026-10-09,Málaga CF,RCD Espanyol de Barcelona,1-1,70,61.4,38.6,home,draw,False,0.02613448521010224,0.6931471805599453
+ESP_1_8_Deportivo Alavés_Atlético de Madrid,PD,2026-10-10,Deportivo Alavés,Atlético de Madrid,1-2,70,62.0,38.0,home,away,False,0.7675828171951555,0.9662927709922091
+ESP_1_8_FC Barcelona_Getafe CF,PD,2026-10-10,FC Barcelona,Getafe CF,3-0,70,62.9,37.1,home,home,True,0.27576348552610547,0.4641397505021345
+ESP_1_8_Real Madrid_Villarreal CF,PD,2026-10-10,Real Madrid,Villarreal CF,1-0,70,62.0,38.0,home,home,True,0.2886178449090795,0.4778425006297924
+ESP_1_8_Elche CF_Celta,PD,2026-10-11,Elche CF,Celta,0-0,70,62.4,37.6,home,draw,False,0.030559481254777993,0.6931471805599453
+ESP_1_8_Real Sociedad_RC Deportivo,PD,2026-10-11,Real Sociedad,RC Deportivo,3-2,70,62.1,37.9,home,home,True,0.2870797924261833,0.4762093959917862
+ESP_1_8_Real Betis_CA Osasuna,PD,2026-10-11,Real Betis,CA Osasuna,5-2,70,61.5,38.5,home,home,True,0.29710237307431314,0.4868216809041412
+ESP_1_8_R. Racing Club_Valencia CF,PD,2026-10-11,R. Racing Club,Valencia CF,2-2,70,63.1,36.9,home,draw,False,0.03448052751137139,0.6931471805599453
+ESP_1_8_Levante UD_Sevilla FC,PD,2026-10-12,Levante UD,Sevilla FC,3-3,70,61.8,38.2,home,draw,False,0.027886849472409735,0.6931471805599453
+ESP_1_9_RC Deportivo_Levante UD,PD,2026-10-16,RC Deportivo,Levante UD,1-1,70,63.0,37.0,home,draw,False,0.03388996758542444,0.6931471805599453
+ESP_1_9_RCD Espanyol de Barcelona_Atlético de Madrid,PD,2026-10-17,RCD Espanyol de Barcelona,Atlético de Madrid,0-1,70,63.1,36.9,home,away,False,0.7973500323032326,0.9980626898351865
+ESP_1_9_Villarreal CF_Elche CF,PD,2026-10-17,Villarreal CF,Elche CF,0-0,70,62.5,37.5,home,draw,False,0.03127686438732622,0.6931471805599453
+ESP_1_9_Real Betis_FC Barcelona,PD,2026-10-17,Real Betis,FC Barcelona,2-5,70,62.7,37.3,home,away,False,0.7857035904621424,0.9855842858391671
+ESP_1_9_Valencia CF_Athletic Club,PD,2026-10-17,Valencia CF,Athletic Club,0-0,70,62.6,37.4,home,draw,False,0.03168233161573596,0.6931471805599453
+ESP_1_9_CA Osasuna_R. Racing Club,PD,2026-10-18,CA Osasuna,R. Racing Club,2-0,70,62.2,37.8,home,home,True,0.2855611446785477,0.4745952203382452
+ESP_1_9_Celta_Deportivo Alavés,PD,2026-10-18,Celta,Deportivo Alavés,2-1,70,62.6,37.4,home,home,True,0.27943933464279536,0.4680710030315209
+ESP_1_9_Málaga CF_Real Sociedad,PD,2026-10-18,Málaga CF,Real Sociedad,2-5,70,63.4,36.6,home,away,False,0.8035737279004175,1.004757525414243
+ESP_1_9_Real Madrid_Sevilla FC,PD,2026-10-18,Real Madrid,Sevilla FC,4-1,70,62.9,37.1,home,home,True,0.2751062026332184,0.4634356763375974
+ESP_1_9_Getafe CF_Rayo Vallecano,PD,2026-10-19,Getafe CF,Rayo Vallecano,1-1,70,63.0,37.0,home,draw,False,0.03388709178848095,0.6931471805599453
+ESP_1_6_Levante UD_Athletic Club,PD,2026-10-21,Levante UD,Athletic Club,3-1,70,62.9,37.1,home,home,True,0.2749248500507314,0.46324135275454764
+ESP_1_10_Deportivo Alavés_Málaga CF,PD,2026-10-23,Deportivo Alavés,Málaga CF,1-1,70,62.9,37.1,home,draw,False,0.03310613900584954,0.6931471805599453
+ESP_1_10_Rayo Vallecano_Elche CF,PD,2026-10-24,Rayo Vallecano,Elche CF,0-3,70,62.6,37.4,home,away,False,0.7837670855332759,0.9835155901064438
+ESP_1_10_R. Racing Club_RCD Espanyol de Barcelona,PD,2026-10-24,R. Racing Club,RCD Espanyol de Barcelona,2-1,70,62.5,37.5,home,home,True,0.28094235731934797,0.46967544112698895
+ESP_1_10_Valencia CF_Villarreal CF,PD,2026-10-24,Valencia CF,Villarreal CF,1-2,70,61.9,38.1,home,away,False,0.7669374716374976,0.9656084135020427
+ESP_1_10_Atlético de Madrid_RC Deportivo,PD,2026-10-24,Atlético de Madrid,RC Deportivo,1-0,70,63.1,36.9,home,home,True,0.27172777994187536,0.45981125565244796
+ESP_1_10_Athletic Club_Getafe CF,PD,2026-10-25,Athletic Club,Getafe CF,4-0,70,62.6,37.4,home,home,True,0.2794397424044398,0.4680714385415888
+ESP_1_10_Celta_Real Betis,PD,2026-10-25,Celta,Real Betis,0-0,70,62.6,37.4,home,draw,False,0.031931683779893534,0.6931471805599453
+ESP_1_10_Real Sociedad_Levante UD,PD,2026-10-25,Real Sociedad,Levante UD,2-1,70,62.6,37.4,home,home,True,0.2797712856651211,0.46842550116949144
+ESP_1_10_FC Barcelona_Real Madrid,PD,2026-10-25,FC Barcelona,Real Madrid,1-2,70,63.1,36.9,home,away,False,0.7967319713093222,0.9973988627296932
+ESP_1_10_Sevilla FC_CA Osasuna,PD,2026-10-26,Sevilla FC,CA Osasuna,2-0,70,63.0,37.0,home,home,True,0.2741404846454117,0.46240058293682856
+ESP_1_11_Villarreal CF_RCD Espanyol de Barcelona,PD,2026-10-30,Villarreal CF,RCD Espanyol de Barcelona,0-1,70,62.9,37.1,home,away,False,0.79060200624017,0.9908248405210633
+ESP_1_11_Levante UD_Atlético de Madrid,PD,2026-10-31,Levante UD,Atlético de Madrid,0-2,70,62.7,37.3,home,away,False,0.7872599456981981,0.98724813720856
+ESP_1_11_Rayo Vallecano_Celta,PD,2026-10-31,Rayo Vallecano,Celta,3-0,70,63.1,36.9,home,home,True,0.2716455891240227,0.4597229642426697
+ESP_1_11_Real Betis_Málaga CF,PD,2026-10-31,Real Betis,Málaga CF,2-1,70,63.1,36.9,home,home,True,0.27293979606132024,0.4611125901695424
+ESP_1_11_FC Barcelona_Deportivo Alavés,PD,2026-10-31,FC Barcelona,Deportivo Alavés,6-1,70,61.6,38.4,home,home,True,0.29534466773730694,0.48496553275693327
+ESP_1_11_Getafe CF_Sevilla FC,PD,2026-11-01,Getafe CF,Sevilla FC,3-1,70,62.9,37.1,home,home,True,0.2757084539525232,0.4640808144879733
+ESP_1_11_R. Racing Club_Real Madrid,PD,2026-11-01,R. Racing Club,Real Madrid,0-3,70,63.1,36.9,home,away,False,0.7971037618378736,0.99779816159455
+ESP_1_11_Elche CF_Valencia CF,PD,2026-11-01,Elche CF,Valencia CF,0-1,70,63.1,36.9,home,away,False,0.7969386858507896,0.9976208636494729
+ESP_1_11_Athletic Club_Real Sociedad,PD,2026-11-01,Athletic Club,Real Sociedad,2-1,70,62.5,37.5,home,home,True,0.2817407702265347,0.47052702626811277
+ESP_1_11_RC Deportivo_CA Osasuna,PD,2026-11-02,RC Deportivo,CA Osasuna,2-1,70,62.0,38.0,home,home,True,0.28880794713697683,0.47804423379085
+ESP_1_12_Sevilla FC_Deportivo Alavés,PD,2026-11-06,Sevilla FC,Deportivo Alavés,0-0,70,62.1,37.9,home,draw,False,0.029250520277399092,0.6931471805599453
+ESP_1_12_Málaga CF_R. Racing Club,PD,2026-11-07,Málaga CF,R. Racing Club,1-2,70,62.3,37.7,home,away,False,0.7771679983894706,0.976478892062928
+ESP_1_12_RCD Espanyol de Barcelona_RC Deportivo,PD,2026-11-07,RCD Espanyol de Barcelona,RC Deportivo,0-0,70,63.1,36.9,home,draw,False,0.0341361708401903,0.6931471805599453
+ESP_1_12_CA Osasuna_Athletic Club,PD,2026-11-07,CA Osasuna,Athletic Club,1-1,70,62.5,37.5,home,draw,False,0.031386967374603496,0.6931471805599453
+ESP_1_12_Valencia CF_Real Madrid,PD,2026-11-07,Valencia CF,Real Madrid,0-3,70,62.5,37.5,home,away,False,0.781154450159594,0.9807273352592643
+ESP_1_12_Elche CF_Real Betis,PD,2026-11-08,Elche CF,Real Betis,0-2,70,63.3,36.7,home,away,False,0.8007436082243852,1.0017108321269823
+ESP_1_12_Real Sociedad_Rayo Vallecano,PD,2026-11-08,Real Sociedad,Rayo Vallecano,1-0,70,62.6,37.4,home,home,True,0.27939956822519674,0.46802852987006305
+ESP_1_12_Celta_Levante UD,PD,2026-11-08,Celta,Levante UD,0-0,70,62.5,37.5,home,draw,False,0.031061576831713303,0.6931471805599453
+ESP_1_12_Villarreal CF_Getafe CF,PD,2026-11-08,Villarreal CF,Getafe CF,2-0,70,63.1,36.9,home,home,True,0.27274767516866183,0.46090639119899846
+ESP_1_12_Atlético de Madrid_FC Barcelona,PD,2026-11-08,Atlético de Madrid,FC Barcelona,1-2,70,63.0,37.0,home,away,False,0.7935179559858568,0.9939497997116411
+ESP_1_13_Athletic Club_RCD Espanyol de Barcelona,PD,2026-11-20,Athletic Club,RCD Espanyol de Barcelona,0-1,70,62.4,37.6,home,away,False,0.7780986394614214,0.9774700535436559
+ESP_1_13_Deportivo Alavés_RC Deportivo,PD,2026-11-21,Deportivo Alavés,RC Deportivo,3-1,70,62.1,37.9,home,home,True,0.2866304191513,0.47573193002998304
+ESP_1_13_Rayo Vallecano_Valencia CF,PD,2026-11-21,Rayo Vallecano,Valencia CF,0-1,70,11.3,88.7,away,away,True,0.025673241439672968,0.12024723239580135
+ESP_1_13_Sevilla FC_Real Betis,PD,2026-11-21,Sevilla FC,Real Betis,1-1,70,62.9,37.1,home,draw,False,0.03327314528665109,0.6931471805599453
+ESP_1_13_Real Madrid_Celta,PD,2026-11-21,Real Madrid,Celta,2-1,70,63.1,36.9,home,home,True,0.27283297285713365,0.4609979429745874
+ESP_1_13_FC Barcelona_Villarreal CF,PD,2026-11-22,FC Barcelona,Villarreal CF,3-2,70,62.7,37.3,home,home,True,0.27825784469826365,0.466808572337029
+ESP_1_13_R. Racing Club_Real Sociedad,PD,2026-11-22,R. Racing Club,Real Sociedad,3-2,70,63.0,37.0,home,home,True,0.2743667142936286,0.46264313169596266
+ESP_1_13_CA Osasuna_Málaga CF,PD,2026-11-22,CA Osasuna,Málaga CF,1-0,70,96.3,3.7,home,home,True,0.002769002837488521,0.03791880553676853
+ESP_1_13_Getafe CF_Atlético de Madrid,PD,2026-11-22,Getafe CF,Atlético de Madrid,0-3,70,63.0,37.0,home,away,False,0.7938280362142474,0.9942823424002899
+ESP_1_13_Levante UD_Elche CF,PD,2026-11-23,Levante UD,Elche CF,1-1,70,63.3,36.7,home,draw,False,0.03555631469353063,0.6931471805599453
+ESP_1_14_Levante UD_R. Racing Club,PD,2026-11-27,Levante UD,R. Racing Club,1-3,70,62.5,37.5,home,away,False,0.781132008632826,0.9807033987210019
+ESP_1_14_Real Betis_Rayo Vallecano,PD,2026-11-28,Real Betis,Rayo Vallecano,0-1,70,62.8,37.2,home,away,False,0.7890399612998125,0.9891524765175362
+ESP_1_14_Málaga CF_Athletic Club,PD,2026-11-28,Málaga CF,Athletic Club,3-4,70,62.6,37.4,home,away,False,0.7840408317762732,0.9838079182423216
+ESP_1_14_Elche CF_Atlético de Madrid,PD,2026-11-28,Elche CF,Atlético de Madrid,2-3,70,62.4,37.6,home,away,False,0.7782834239652654,0.977666901105236
+ESP_1_14_Real Madrid_Deportivo Alavés,PD,2026-11-28,Real Madrid,Deportivo Alavés,1-2,70,62.4,37.6,home,away,False,0.7791801826694118,0.9786224204449261
+ESP_1_14_Valencia CF_CA Osasuna,PD,2026-11-29,Valencia CF,CA Osasuna,1-1,70,63.0,37.0,home,draw,False,0.03395208759654368,0.6931471805599453
+ESP_1_14_RC Deportivo_FC Barcelona,PD,2026-11-29,RC Deportivo,FC Barcelona,1-5,70,62.6,37.4,home,away,False,0.7847445242830926,0.9845595354769646
+ESP_1_14_Celta_Villarreal CF,PD,2026-11-29,Celta,Villarreal CF,1-2,70,62.4,37.6,home,away,False,0.7793153317183071,0.9787664566975687
+ESP_1_14_Real Sociedad_Sevilla FC,PD,2026-11-29,Real Sociedad,Sevilla FC,2-4,70,63.0,37.0,home,away,False,0.7935653375014379,0.9940006106294046
+GER_1_1_FC Bayern München_VfB Stuttgart,BL1,2026-08-28,FC Bayern München,VfB Stuttgart,5-1,70,63.1,36.9,home,home,True,0.2726928439562696,0.460847536590205
+GER_1_1_1. FC Köln_TSG Hoffenheim,BL1,2026-08-29,1. FC Köln,TSG Hoffenheim,3-2,70,63.0,37.0,home,home,True,0.27306856706871385,0.46125078032771766
+GER_1_1_1. FC Union Berlin_Eintracht Frankfurt,BL1,2026-08-29,1. FC Union Berlin,Eintracht Frankfurt,3-3,70,63.7,36.3,home,draw,False,0.03755750729220933,0.6931471805599453
+GER_1_1_1. FSV Mainz 05_SC Paderborn 07,BL1,2026-08-29,1. FSV Mainz 05,SC Paderborn 07,0-0,70,63.2,36.8,home,draw,False,0.0350026433992682,0.6931471805599453
+GER_1_1_RB Leipzig_Borussia Mönchengladbach,BL1,2026-08-29,RB Leipzig,Borussia Mönchengladbach,3-0,70,63.2,36.8,home,home,True,0.2703481545285318,0.4583284885206464
+GER_1_1_SV 07 Elversberg_Bayer 04 Leverkusen,BL1,2026-08-29,SV 07 Elversberg,Bayer 04 Leverkusen,3-2,70,63.5,36.5,home,home,True,0.267047050868111,0.4547741253029238
+GER_1_1_Borussia Dortmund_Hamburger SV,BL1,2026-08-29,Borussia Dortmund,Hamburger SV,2-0,70,63.0,37.0,home,home,True,0.27348656120318643,0.46169925641063697
+GER_1_1_SC Freiburg_SV Werder Bremen,BL1,2026-08-30,SC Freiburg,SV Werder Bremen,4-1,70,63.1,36.9,home,home,True,0.2723360559345277,0.46046450826319324
+GER_1_1_FC Augsburg_FC Schalke 04,BL1,2026-08-30,FC Augsburg,FC Schalke 04,3-0,70,62.6,37.4,home,home,True,0.27923880080357266,0.46785680721557377
+GER_1_2_VfB Stuttgart_1. FC Köln,BL1,2026-09-04,VfB Stuttgart,1. FC Köln,4-1,70,61.2,38.8,home,home,True,0.30158912362190743,0.49155051252833265
+GER_1_2_Bayer 04 Leverkusen_1. FC Union Berlin,BL1,2026-09-05,Bayer 04 Leverkusen,1. FC Union Berlin,4-0,70,62.2,37.8,home,home,True,0.2854636160559151,0.4744914994591647
+GER_1_2_Borussia Mönchengladbach_SV 07 Elversberg,BL1,2026-09-05,Borussia Mönchengladbach,SV 07 Elversberg,3-4,70,63.1,36.9,home,away,False,0.7956895548762352,0.9962796721978474
+GER_1_2_SC Paderborn 07_SC Freiburg,BL1,2026-09-05,SC Paderborn 07,SC Freiburg,0-1,70,63.2,36.8,home,away,False,0.7981620651909311,0.9989351309812753
+GER_1_2_SV Werder Bremen_RB Leipzig,BL1,2026-09-05,SV Werder Bremen,RB Leipzig,3-1,70,63.0,37.0,home,home,True,0.2732961789075059,0.4614950082009754
+GER_1_2_TSG Hoffenheim_Borussia Dortmund,BL1,2026-09-05,TSG Hoffenheim,Borussia Dortmund,2-3,70,62.9,37.1,home,away,False,0.7920217360157938,0.9923458324117338
+GER_1_2_FC Schalke 04_FC Bayern München,BL1,2026-09-05,FC Schalke 04,FC Bayern München,0-0,70,62.5,37.5,home,draw,False,0.03136064663168307,0.6931471805599453
+GER_1_2_Hamburger SV_1. FSV Mainz 05,BL1,2026-09-06,Hamburger SV,1. FSV Mainz 05,0-5,70,63.0,37.0,home,away,False,0.7934951188609065,0.9939253100505244
+GER_1_2_Eintracht Frankfurt_FC Augsburg,BL1,2026-09-06,Eintracht Frankfurt,FC Augsburg,1-4,70,63.3,36.7,home,away,False,0.8024274183178185,1.0035230240271353
+GER_1_3_1. FC Union Berlin_FC Schalke 04,BL1,2026-09-11,1. FC Union Berlin,FC Schalke 04,1-3,70,63.3,36.7,home,away,False,0.8018674748033539,1.002920234441584
+GER_1_3_1. FSV Mainz 05_Eintracht Frankfurt,BL1,2026-09-12,1. FSV Mainz 05,Eintracht Frankfurt,1-3,70,61.9,38.1,home,away,False,0.7652422462427576,0.9638115676024842
+GER_1_3_Borussia Dortmund_SC Paderborn 07,BL1,2026-09-12,Borussia Dortmund,SC Paderborn 07,3-0,70,62.7,37.3,home,home,True,0.2787233998712413,0.467306150535762
+GER_1_3_FC Augsburg_Bayer 04 Leverkusen,BL1,2026-09-12,FC Augsburg,Bayer 04 Leverkusen,2-2,70,62.0,38.0,home,draw,False,0.028637266068509342,0.6931471805599453
+GER_1_3_SC Freiburg_Borussia Mönchengladbach,BL1,2026-09-12,SC Freiburg,Borussia Mönchengladbach,5-0,70,62.5,37.5,home,home,True,0.28186652403004153,0.47066111097310126
+GER_1_3_TSG Hoffenheim_VfB Stuttgart,BL1,2026-09-12,TSG Hoffenheim,VfB Stuttgart,2-1,70,63.3,36.7,home,home,True,0.2696292215698133,0.4575551808584675
+GER_1_3_1. FC Köln_SV Werder Bremen,BL1,2026-09-12,1. FC Köln,SV Werder Bremen,1-1,70,63.2,36.8,home,draw,False,0.03458970797740815,0.6931471805599453
+GER_1_3_RB Leipzig_Hamburger SV,BL1,2026-09-13,RB Leipzig,Hamburger SV,5-0,70,62.7,37.3,home,home,True,0.2776544390406172,0.466163410610662
+GER_1_3_SV 07 Elversberg_FC Bayern München,BL1,2026-09-13,SV 07 Elversberg,FC Bayern München,1-2,70,62.3,37.7,home,away,False,0.7754556800054101,0.9746562346903276
+GER_1_4_FC Bayern München_1. FC Union Berlin,BL1,2026-09-18,FC Bayern München,1. FC Union Berlin,7-0,70,62.9,37.1,home,home,True,0.2754951016050053,0.46385230220552326
+GER_1_4_Borussia Mönchengladbach_1. FSV Mainz 05,BL1,2026-09-19,Borussia Mönchengladbach,1. FSV Mainz 05,3-4,70,63.3,36.7,home,away,False,0.802514438193795,1.0036167162773115
+GER_1_4_Eintracht Frankfurt_SC Freiburg,BL1,2026-09-19,Eintracht Frankfurt,SC Freiburg,2-2,70,63.1,36.9,home,draw,False,0.034208986925484644,0.6931471805599453
+GER_1_4_Hamburger SV_1. FC Köln,BL1,2026-09-19,Hamburger SV,1. FC Köln,2-1,70,62.8,37.2,home,home,True,0.276584907796418,0.46501916643824553
+GER_1_4_SV Werder Bremen_FC Augsburg,BL1,2026-09-19,SV Werder Bremen,FC Augsburg,3-2,70,62.7,37.3,home,home,True,0.2778841420969043,0.4664090427602185
+GER_1_4_VfB Stuttgart_Borussia Dortmund,BL1,2026-09-19,VfB Stuttgart,Borussia Dortmund,0-1,70,62.5,37.5,home,away,False,0.7801465502228102,0.9796525166402407
+GER_1_4_Bayer 04 Leverkusen_RB Leipzig,BL1,2026-09-20,Bayer 04 Leverkusen,RB Leipzig,2-0,70,61.7,38.3,home,home,True,0.293539970340119,0.48305759905316026
+GER_1_4_FC Schalke 04_SV 07 Elversberg,BL1,2026-09-20,FC Schalke 04,SV 07 Elversberg,0-0,70,61.7,38.3,home,draw,False,0.02716387427914349,0.6931471805599453
+GER_1_4_SC Paderborn 07_TSG Hoffenheim,BL1,2026-09-20,SC Paderborn 07,TSG Hoffenheim,3-1,70,63.2,36.8,home,home,True,0.27100012017390207,0.4590293918776042
+GER_1_5_Borussia Dortmund_SV Werder Bremen,BL1,2026-10-09,Borussia Dortmund,SV Werder Bremen,2-2,70,61.8,38.2,home,draw,False,0.027717835565186567,0.6931471805599453
+GER_1_5_1. FC Union Berlin_SV 07 Elversberg,BL1,2026-10-10,1. FC Union Berlin,SV 07 Elversberg,1-0,70,63.5,36.5,home,home,True,0.2669951133341571,0.4547181292661622
+GER_1_5_1. FSV Mainz 05_Bayer 04 Leverkusen,BL1,2026-10-10,1. FSV Mainz 05,Bayer 04 Leverkusen,3-4,70,63.1,36.9,home,away,False,0.795572027207769,0.9961535211951394
+GER_1_5_FC Augsburg_FC Bayern München,BL1,2026-10-10,FC Augsburg,FC Bayern München,2-2,70,62.6,37.4,home,draw,False,0.031816518173399616,0.6931471805599453
+GER_1_5_SC Paderborn 07_VfB Stuttgart,BL1,2026-10-10,SC Paderborn 07,VfB Stuttgart,0-2,70,62.8,37.2,home,away,False,0.789172835430649,0.9892946904037955
+GER_1_5_TSG Hoffenheim_Hamburger SV,BL1,2026-10-10,TSG Hoffenheim,Hamburger SV,2-3,70,62.7,37.3,home,away,False,0.7868070741769124,0.9867638704410521
+GER_1_5_RB Leipzig_Eintracht Frankfurt,BL1,2026-10-10,RB Leipzig,Eintracht Frankfurt,6-0,70,62.7,37.3,home,home,True,0.2775953718471063,0.46610024064927436
+GER_1_5_1. FC Köln_Borussia Mönchengladbach,BL1,2026-10-11,1. FC Köln,Borussia Mönchengladbach,2-1,70,63.2,36.8,home,home,True,0.2703363197513529,0.45831576213995434
+GER_1_5_SC Freiburg_FC Schalke 04,BL1,2026-10-11,SC Freiburg,FC Schalke 04,2-1,70,62.4,37.6,home,home,True,0.28314352701319234,0.4720220388752635
+GER_1_6_Eintracht Frankfurt_1. FC Köln,BL1,2026-10-16,Eintracht Frankfurt,1. FC Köln,1-0,70,62.3,37.7,home,home,True,0.2844190457286584,0.4733801699535927
+GER_1_6_1. FC Union Berlin_Borussia Dortmund,BL1,2026-10-17,1. FC Union Berlin,Borussia Dortmund,0-0,70,64.4,35.6,home,draw,False,0.04121939603220165,0.6931471805599453
+GER_1_6_FC Schalke 04_1. FSV Mainz 05,BL1,2026-10-17,FC Schalke 04,1. FSV Mainz 05,0-1,70,63.0,37.0,home,away,False,0.7937777692756035,0.9942284309854084
+GER_1_6_Hamburger SV_VfB Stuttgart,BL1,2026-10-17,Hamburger SV,VfB Stuttgart,1-0,70,61.7,38.3,home,home,True,0.2928186185121973,0.48229436263958286
+GER_1_6_SV 07 Elversberg_FC Augsburg,BL1,2026-10-17,SV 07 Elversberg,FC Augsburg,4-3,70,63.3,36.7,home,home,True,0.26955460912606866,0.45747490053802375
+GER_1_6_SV Werder Bremen_SC Paderborn 07,BL1,2026-10-17,SV Werder Bremen,SC Paderborn 07,2-2,70,63.2,36.8,home,draw,False,0.03499259300663543,0.6931471805599453
+GER_1_6_FC Bayern München_RB Leipzig,BL1,2026-10-17,FC Bayern München,RB Leipzig,6-1,70,62.0,38.0,home,home,True,0.28822019099832535,0.4774204339667546
+GER_1_6_Bayer 04 Leverkusen_SC Freiburg,BL1,2026-10-18,Bayer 04 Leverkusen,SC Freiburg,2-1,70,63.3,36.7,home,home,True,0.2688943958775654,0.4567643310592604
+GER_1_6_Borussia Mönchengladbach_TSG Hoffenheim,BL1,2026-10-18,Borussia Mönchengladbach,TSG Hoffenheim,1-2,70,62.8,37.2,home,away,False,0.787699556883395,0.9877183154843155
+GER_1_7_VfB Stuttgart_Borussia Mönchengladbach,BL1,2026-10-23,VfB Stuttgart,Borussia Mönchengladbach,2-3,70,62.4,37.6,home,away,False,0.7779646693868624,0.9773273472803661
+GER_1_7_1. FC Köln_FC Schalke 04,BL1,2026-10-24,1. FC Köln,FC Schalke 04,0-0,70,62.3,37.7,home,draw,False,0.03006978277565791,0.6931471805599453
+GER_1_7_1. FSV Mainz 05_SV Werder Bremen,BL1,2026-10-24,1. FSV Mainz 05,SV Werder Bremen,2-3,70,63.0,37.0,home,away,False,0.7946367410575956,0.995149845359535
+GER_1_7_FC Augsburg_1. FC Union Berlin,BL1,2026-10-24,FC Augsburg,1. FC Union Berlin,1-1,70,62.8,37.2,home,draw,False,0.03258776265274485,0.6931471805599453
+GER_1_7_RB Leipzig_SV 07 Elversberg,BL1,2026-10-24,RB Leipzig,SV 07 Elversberg,4-0,70,62.5,37.5,home,home,True,0.2809848994904668,0.46972082869510196
+GER_1_7_SC Paderborn 07_Hamburger SV,BL1,2026-10-24,SC Paderborn 07,Hamburger SV,1-0,70,63.0,37.0,home,home,True,0.2731602198953545,0.4613491290227716
+GER_1_7_Borussia Dortmund_Eintracht Frankfurt,BL1,2026-10-24,Borussia Dortmund,Eintracht Frankfurt,1-0,70,62.6,37.4,home,home,True,0.2803508520657473,0.46904423071159074
+GER_1_7_TSG Hoffenheim_Bayer 04 Leverkusen,BL1,2026-10-25,TSG Hoffenheim,Bayer 04 Leverkusen,3-0,70,62.4,37.6,home,home,True,0.2822229572851591,0.47104109231728386
+GER_1_7_SC Freiburg_FC Bayern München,BL1,2026-10-25,SC Freiburg,FC Bayern München,1-3,70,62.9,37.1,home,away,False,0.7911560004937563,0.9914182354883802
+GER_1_8_SV 07 Elversberg_1. FSV Mainz 05,BL1,2026-10-30,SV 07 Elversberg,1. FSV Mainz 05,4-1,70,62.6,37.4,home,home,True,0.2798341108199052,0.46849258406539995
+GER_1_8_Bayer 04 Leverkusen_VfB Stuttgart,BL1,2026-10-31,Bayer 04 Leverkusen,VfB Stuttgart,2-4,70,62.7,37.3,home,away,False,0.7850506351043098,0.9848865650151472
+GER_1_8_Borussia Mönchengladbach_SC Paderborn 07,BL1,2026-10-31,Borussia Mönchengladbach,SC Paderborn 07,0-0,70,62.6,37.4,home,draw,False,0.03197858859424357,0.6931471805599453
+GER_1_8_FC Augsburg_SC Freiburg,BL1,2026-10-31,FC Augsburg,SC Freiburg,1-2,70,63.1,36.9,home,away,False,0.7953653231555362,0.9959316666868802
+GER_1_8_FC Schalke 04_RB Leipzig,BL1,2026-10-31,FC Schalke 04,RB Leipzig,0-2,70,62.5,37.5,home,away,False,0.7802860518362525,0.9798012528489302
+GER_1_8_SV Werder Bremen_TSG Hoffenheim,BL1,2026-10-31,SV Werder Bremen,TSG Hoffenheim,2-0,70,62.8,37.2,home,home,True,0.2770920454029749,0.46556184258993577
+GER_1_8_FC Bayern München_Borussia Dortmund,BL1,2026-10-31,FC Bayern München,Borussia Dortmund,2-2,70,62.6,37.4,home,draw,False,0.03177682996246071,0.6931471805599453
+GER_1_8_1. FC Union Berlin_1. FC Köln,BL1,2026-11-01,1. FC Union Berlin,1. FC Köln,1-1,70,62.2,37.8,home,draw,False,0.029997342791116037,0.6931471805599453
+GER_1_8_Eintracht Frankfurt_Hamburger SV,BL1,2026-11-01,Eintracht Frankfurt,Hamburger SV,3-1,70,63.3,36.7,home,home,True,0.2689079482732921,0.4567789208186616
+GER_1_9_Hamburger SV_Borussia Mönchengladbach,BL1,2026-11-06,Hamburger SV,Borussia Mönchengladbach,3-1,70,62.8,37.2,home,home,True,0.2769449486893973,0.46540445866959124
+GER_1_9_1. FSV Mainz 05_FC Bayern München,BL1,2026-11-07,1. FSV Mainz 05,FC Bayern München,1-2,70,63.3,36.7,home,away,False,0.8013306437313916,1.0023424693269987
+GER_1_9_Borussia Dortmund_SV 07 Elversberg,BL1,2026-11-07,Borussia Dortmund,SV 07 Elversberg,2-1,70,63.6,36.4,home,home,True,0.2644953378396857,0.45202026505322795
+GER_1_9_RB Leipzig_FC Augsburg,BL1,2026-11-07,RB Leipzig,FC Augsburg,5-2,70,62.6,37.4,home,home,True,0.27953893562508136,0.46817737811587784
+GER_1_9_SC Paderborn 07_Eintracht Frankfurt,BL1,2026-11-07,SC Paderborn 07,Eintracht Frankfurt,2-2,70,63.2,36.8,home,draw,False,0.034734227262015235,0.6931471805599453
+GER_1_9_VfB Stuttgart_SV Werder Bremen,BL1,2026-11-07,VfB Stuttgart,SV Werder Bremen,1-0,70,62.5,37.5,home,home,True,0.2809038730744787,0.46963438171036076
+GER_1_9_1. FC Köln_Bayer 04 Leverkusen,BL1,2026-11-08,1. FC Köln,Bayer 04 Leverkusen,1-2,70,62.7,37.3,home,away,False,0.7866158178937436,0.9865593839211532
+GER_1_9_SC Freiburg_1. FC Union Berlin,BL1,2026-11-08,SC Freiburg,1. FC Union Berlin,2-0,70,63.1,36.9,home,home,True,0.2716905527602165,0.4597712659817685
+GER_1_9_TSG Hoffenheim_FC Schalke 04,BL1,2026-11-08,TSG Hoffenheim,FC Schalke 04,2-1,70,63.3,36.7,home,home,True,0.26931464293332624,0.457216673850037
+GER_1_10_FC Bayern München_1. FC Köln,BL1,2026-11-20,FC Bayern München,1. FC Köln,1-1,70,62.2,37.8,home,draw,False,0.029762290089417505,0.6931471805599453
+GER_1_10_1. FC Union Berlin_RB Leipzig,BL1,2026-11-21,1. FC Union Berlin,RB Leipzig,1-5,70,62.7,37.3,home,away,False,0.7871310586168507,0.98711030535957
+GER_1_10_Bayer 04 Leverkusen_SC Paderborn 07,BL1,2026-11-21,Bayer 04 Leverkusen,SC Paderborn 07,4-0,70,63.3,36.7,home,home,True,0.2700506585543744,0.4580085445154056
+GER_1_10_Borussia Mönchengladbach_Borussia Dortmund,BL1,2026-11-21,Borussia Mönchengladbach,Borussia Dortmund,0-1,70,62.0,38.0,home,away,False,0.7694946839830246,0.9683212749636125
+GER_1_10_Eintracht Frankfurt_TSG Hoffenheim,BL1,2026-11-21,Eintracht Frankfurt,TSG Hoffenheim,1-0,70,63.3,36.7,home,home,True,0.27008756729118616,0.4580482422691575
+GER_1_10_SV 07 Elversberg_SC Freiburg,BL1,2026-11-21,SV 07 Elversberg,SC Freiburg,0-1,70,62.6,37.4,home,away,False,0.7842401384894817,0.9840207755510209
+GER_1_10_FC Schalke 04_VfB Stuttgart,BL1,2026-11-21,FC Schalke 04,VfB Stuttgart,0-0,70,62.7,37.3,home,draw,False,0.03227745164309883,0.6931471805599453
+GER_1_10_FC Augsburg_1. FSV Mainz 05,BL1,2026-11-22,FC Augsburg,1. FSV Mainz 05,3-1,70,62.3,37.7,home,home,True,0.2844975333910068,0.4734637017149343
+GER_1_10_SV Werder Bremen_Hamburger SV,BL1,2026-11-22,SV Werder Bremen,Hamburger SV,4-0,70,61.5,38.5,home,home,True,0.29618848844087325,0.48585687017261114
+GER_1_11_SV Werder Bremen_Borussia Mönchengladbach,BL1,2026-11-27,SV Werder Bremen,Borussia Mönchengladbach,3-3,70,63.3,36.7,home,draw,False,0.03532593347833997,0.6931471805599453
+GER_1_11_1. FC Köln_SV 07 Elversberg,BL1,2026-11-28,1. FC Köln,SV 07 Elversberg,5-0,70,62.9,37.1,home,home,True,0.27454274127021816,0.462831827923172
+GER_1_11_1. FSV Mainz 05_1. FC Union Berlin,BL1,2026-11-28,1. FSV Mainz 05,1. FC Union Berlin,2-1,70,63.1,36.9,home,home,True,0.271869770765209,0.45996377261556837
+GER_1_11_Hamburger SV_FC Bayern München,BL1,2026-11-28,Hamburger SV,FC Bayern München,0-0,70,62.5,37.5,home,draw,False,0.03143064471207209,0.6931471805599453
+GER_1_11_SC Paderborn 07_FC Schalke 04,BL1,2026-11-28,SC Paderborn 07,FC Schalke 04,8-1,70,62.7,37.3,home,home,True,0.2776818596005746,0.4661927348569003
+GER_1_11_VfB Stuttgart_Eintracht Frankfurt,BL1,2026-11-28,VfB Stuttgart,Eintracht Frankfurt,2-2,70,62.7,37.3,home,draw,False,0.032392097149430824,0.6931471805599453
+GER_1_11_SC Freiburg_RB Leipzig,BL1,2026-11-29,SC Freiburg,RB Leipzig,2-2,70,62.7,37.3,home,draw,False,0.032388673785949736,0.6931471805599453
+GER_1_11_TSG Hoffenheim_FC Augsburg,BL1,2026-11-29,TSG Hoffenheim,FC Augsburg,0-4,70,63.4,36.6,home,away,False,0.8032748081812514,1.0044355462036894
+GER_1_11_Borussia Dortmund_Bayer 04 Leverkusen,BL1,2026-11-29,Borussia Dortmund,Bayer 04 Leverkusen,1-2,70,62.8,37.2,home,away,False,0.7895205012070124,0.9896668327512271
+ITA_1_1_Internazionale_Monza,SA,2026-08-22,Internazionale,Monza,4-1,70,63.0,37.0,home,home,True,0.273498363658245,0.46171191749404616
+ITA_1_1_Udinese_Como,SA,2026-08-22,Udinese,Como,1-1,70,62.1,37.9,home,draw,False,0.029365933259861518,0.6931471805599453
+ITA_1_1_Genoa_Napoli,SA,2026-08-22,Genoa,Napoli,0-2,70,63.3,36.7,home,away,False,0.8024917383553865,1.0035922755395916
+ITA_1_1_Parma_Cagliari,SA,2026-08-22,Parma,Cagliari,0-1,70,63.5,36.5,home,away,False,0.8074684232913502,1.008956686475841
+ITA_1_1_Frosinone_Juventus,SA,2026-08-23,Frosinone,Juventus,0-1,70,10.9,89.1,away,away,True,0.023744200609512132,0.1153650254704112
+ITA_1_1_Venezia_Lecce,SA,2026-08-23,Venezia,Lecce,0-2,70,61.8,38.2,home,away,False,0.7634468723241534,0.9619099182229516
+ITA_1_1_Atalanta_Sassuolo,SA,2026-08-23,Atalanta,Sassuolo,2-1,70,63.4,36.6,home,home,True,0.26751875853660256,0.4552825875281767
+ITA_1_1_Torino_Milan,SA,2026-08-23,Torino,Milan,1-2,70,62.8,37.2,home,away,False,0.7889659500639263,0.9890732665911028
+ITA_1_1_Bologna_Lazio,SA,2026-08-24,Bologna,Lazio,0-1,70,62.8,37.2,home,away,False,0.789388761470296,0.9895258115429968
+ITA_1_1_Roma_Fiorentina,SA,2026-08-24,Roma,Fiorentina,4-0,70,62.6,37.4,home,home,True,0.2799775585639045,0.46864574209071286
+ITA_1_2_Milan_Venezia,SA,2026-08-28,Milan,Venezia,2-0,70,63.1,36.9,home,home,True,0.27274575591352324,0.4609043311544651
+ITA_1_2_Fiorentina_Frosinone,SA,2026-08-29,Fiorentina,Frosinone,0-3,70,62.1,37.9,home,away,False,0.7716378720833631,0.9705971116056226
+ITA_1_2_Monza_Udinese,SA,2026-08-29,Monza,Udinese,2-3,70,63.6,36.4,home,away,False,0.8090062577409247,1.0106168082584819
+ITA_1_2_Sassuolo_Torino,SA,2026-08-29,Sassuolo,Torino,2-1,70,63.3,36.7,home,home,True,0.2686978181912746,0.4565526889818238
+ITA_1_2_Juventus_Parma,SA,2026-08-29,Juventus,Parma,2-0,70,63.4,36.6,home,home,True,0.26772684103137323,0.45550682305051216
+ITA_1_2_Napoli_Como,SA,2026-08-30,Napoli,Como,1-2,70,62.6,37.4,home,away,False,0.7836732179106765,0.983415358671752
+ITA_1_2_Cagliari_Internazionale,SA,2026-08-30,Cagliari,Internazionale,0-1,70,63.5,36.5,home,away,False,0.8052061849759102,1.0065166885016714
+ITA_1_2_Lazio_Genoa,SA,2026-08-30,Lazio,Genoa,1-0,70,62.3,37.7,home,home,True,0.284497480830906,0.47346364577851974
+ITA_1_2_Lecce_Roma,SA,2026-08-31,Lecce,Roma,0-4,70,63.4,36.6,home,away,False,0.8041454617877941,1.0053734864547026
+ITA_1_2_Atalanta_Bologna,SA,2026-08-31,Atalanta,Bologna,1-0,70,63.5,36.5,home,home,True,0.2661550005599478,0.4538120466870001
+ITA_1_3_Genoa_Como,SA,2026-09-04,Genoa,Como,1-4,70,62.8,37.2,home,away,False,0.7888835238839121,0.9889850536505169
+ITA_1_3_Fiorentina_Torino,SA,2026-09-05,Fiorentina,Torino,1-2,70,63.1,36.9,home,away,False,0.7964394974559508,0.9970847956510929
+ITA_1_3_Internazionale_Napoli,SA,2026-09-05,Internazionale,Napoli,3-2,70,63.7,36.3,home,home,True,0.2630900722468532,0.4505012487719852
+ITA_1_3_Roma_Atalanta,SA,2026-09-05,Roma,Atalanta,2-1,70,63.0,37.0,home,home,True,0.2744903869632739,0.46277570810345914
+ITA_1_3_Frosinone_Venezia,SA,2026-09-06,Frosinone,Venezia,3-2,70,62.8,37.2,home,home,True,0.2763409799312848,0.4647580726564866
+ITA_1_3_Parma_Monza,SA,2026-09-06,Parma,Monza,1-1,70,62.7,37.3,home,draw,False,0.03203199431715456,0.6931471805599453
+ITA_1_3_Bologna_Sassuolo,SA,2026-09-06,Bologna,Sassuolo,2-2,70,62.7,37.3,home,draw,False,0.03223183812636411,0.6931471805599453
+ITA_1_3_Juventus_Milan,SA,2026-09-06,Juventus,Milan,1-1,70,62.3,37.7,home,draw,False,0.030187036673896106,0.6931471805599453
+ITA_1_3_Cagliari_Lecce,SA,2026-09-07,Cagliari,Lecce,1-0,70,95.9,4.1,home,home,True,0.00335906785541172,0.0418455568999177
+ITA_1_3_Udinese_Lazio,SA,2026-09-07,Udinese,Lazio,1-2,70,62.6,37.4,home,away,False,0.7846437087406917,0.984451839944721
+ITA_1_4_Venezia_Fiorentina,SA,2026-09-11,Venezia,Fiorentina,2-4,70,62.5,37.5,home,away,False,0.7804957632146176,0.9800248631131544
+ITA_1_4_Genoa_Frosinone,SA,2026-09-12,Genoa,Frosinone,1-1,70,62.2,37.8,home,draw,False,0.029864730636084125,0.6931471805599453
+ITA_1_4_Lazio_Milan,SA,2026-09-12,Lazio,Milan,2-2,70,63.4,36.6,home,draw,False,0.035864728527797235,0.6931471805599453
+ITA_1_4_Atalanta_Cagliari,SA,2026-09-12,Atalanta,Cagliari,1-2,70,62.4,37.6,home,away,False,0.7783811925560531,0.9777710584237393
+ITA_1_4_Lecce_Monza,SA,2026-09-13,Lecce,Monza,3-2,70,63.4,36.6,home,home,True,0.26851930210664543,0.4563604643610349
+ITA_1_4_Napoli_Bologna,SA,2026-09-13,Napoli,Bologna,1-0,70,63.6,36.4,home,home,True,0.2649128728055937,0.45247126385587655
+ITA_1_4_Sassuolo_Juventus,SA,2026-09-13,Sassuolo,Juventus,3-2,70,63.0,37.0,home,home,True,0.2737709820612534,0.4620043374857967
+ITA_1_4_Como_Parma,SA,2026-09-14,Como,Parma,2-1,70,63.6,36.4,home,home,True,0.26428962888265106,0.45179801324168883
+ITA_1_4_Torino_Roma,SA,2026-09-14,Torino,Roma,0-2,70,63.4,36.6,home,away,False,0.8038543325865825,1.0050598165705373
+ITA_1_4_Internazionale_Udinese,SA,2026-09-14,Internazionale,Udinese,5-3,70,62.6,37.4,home,home,True,0.2795604522238426,0.46820035710708696
+ITA_1_5_Monza_Sassuolo,SA,2026-09-18,Monza,Sassuolo,2-1,70,63.2,36.8,home,home,True,0.2705927908600968,0.4585915290646262
+ITA_1_5_Bologna_Torino,SA,2026-09-19,Bologna,Torino,1-1,70,63.0,37.0,home,draw,False,0.03359434971329975,0.6931471805599453
+ITA_1_5_Udinese_Cagliari,SA,2026-09-19,Udinese,Cagliari,0-1,70,62.7,37.3,home,away,False,0.7861605038707707,0.9860726415523238
+ITA_1_5_Roma_Internazionale,SA,2026-09-19,Roma,Internazionale,2-2,70,63.3,36.7,home,draw,False,0.035319981096119696,0.6931471805599453
+ITA_1_5_Venezia_Lazio,SA,2026-09-19,Venezia,Lazio,0-2,70,62.4,37.6,home,away,False,0.777643169983882,0.9769849158423187
+ITA_1_5_Fiorentina_Napoli,SA,2026-09-20,Fiorentina,Napoli,1-1,70,62.5,37.5,home,draw,False,0.031217208015504302,0.6931471805599453
+ITA_1_5_Frosinone_Como,SA,2026-09-20,Frosinone,Como,2-0,70,62.4,37.6,home,home,True,0.2824016489942197,0.47123155347356477
+ITA_1_5_Parma_Genoa,SA,2026-09-20,Parma,Genoa,2-1,70,62.8,37.2,home,home,True,0.2761047631192358,0.46450518772354993
+ITA_1_5_Juventus_Atalanta,SA,2026-09-20,Juventus,Atalanta,2-0,70,62.0,38.0,home,home,True,0.28834349900375134,0.4775513241626122
+ITA_1_5_Milan_Lecce,SA,2026-09-20,Milan,Lecce,3-0,70,63.1,36.9,home,home,True,0.27303153271378766,0.4612110384209818
+ITA_1_6_Genoa_Fiorentina,SA,2026-10-10,Genoa,Fiorentina,2-1,70,62.8,37.2,home,home,True,0.27685277211579645,0.465305827052228
+ITA_1_6_Internazionale_Parma,SA,2026-10-10,Internazionale,Parma,3-0,70,62.6,37.4,home,home,True,0.28021947568903466,0.4689039993649927
+ITA_1_6_Napoli_Frosinone,SA,2026-10-10,Napoli,Frosinone,3-0,70,62.3,37.7,home,home,True,0.28362407475292056,0.47253385241992707
+ITA_1_6_Como_Roma,SA,2026-10-11,Como,Roma,0-0,70,63.1,36.9,home,draw,False,0.034565025250837045,0.6931471805599453
+ITA_1_6_Lazio_Monza,SA,2026-10-11,Lazio,Monza,3-1,70,62.1,37.9,home,home,True,0.287472536825328,0.47662657354631316
+ITA_1_6_Lecce_Bologna,SA,2026-10-11,Lecce,Bologna,1-2,70,63.0,37.0,home,away,False,0.7927786149065171,0.9931570840720727
+ITA_1_6_Sassuolo_Milan,SA,2026-10-11,Sassuolo,Milan,1-1,70,62.8,37.2,home,draw,False,0.032651420981323766,0.6931471805599453
+ITA_1_6_Cagliari_Juventus,SA,2026-10-11,Cagliari,Juventus,1-1,70,63.2,36.8,home,draw,False,0.0349547078618723,0.6931471805599453
+ITA_1_6_Atalanta_Venezia,SA,2026-10-12,Atalanta,Venezia,3-1,70,63.1,36.9,home,home,True,0.2722257203130818,0.46034603682954794
+ITA_1_6_Torino_Udinese,SA,2026-10-12,Torino,Udinese,2-1,70,62.9,37.1,home,home,True,0.2751931181180985,0.46352879901472915
+ITA_1_7_Frosinone_Sassuolo,SA,2026-10-16,Frosinone,Sassuolo,4-2,70,62.6,37.4,home,home,True,0.2799579315193536,0.4686247873821698
+ITA_1_7_Venezia_Napoli,SA,2026-10-17,Venezia,Napoli,1-0,70,63.0,37.0,home,home,True,0.27447636977193,0.46276068237082807
+ITA_1_7_Bologna_Internazionale,SA,2026-10-17,Bologna,Internazionale,1-3,70,63.6,36.4,home,away,False,0.8095533760682394,1.0112077171596623
+ITA_1_7_Roma_Genoa,SA,2026-10-17,Roma,Genoa,2-0,70,62.6,37.4,home,home,True,0.2803761408513976,0.4690712224856896
+ITA_1_7_Udinese_Lecce,SA,2026-10-18,Udinese,Lecce,0-3,70,61.9,38.1,home,away,False,0.7656800703151313,0.9642755183247488
+ITA_1_7_Fiorentina_Como,SA,2026-10-18,Fiorentina,Como,1-3,70,62.1,37.9,home,away,False,0.7719359032748602,0.9709137486729345
+ITA_1_7_Milan_Atalanta,SA,2026-10-18,Milan,Atalanta,3-2,70,61.8,38.2,home,home,True,0.29119669972053464,0.4805769596796116
+ITA_1_7_Juventus_Lazio,SA,2026-10-18,Juventus,Lazio,0-3,70,62.2,37.8,home,away,False,0.7729079817690504,0.9719467856023558
+ITA_1_7_Monza_Cagliari,SA,2026-10-19,Monza,Cagliari,4-0,70,63.0,37.0,home,home,True,0.27323010667404823,0.4614241169227552
+ITA_1_7_Parma_Torino,SA,2026-10-19,Parma,Torino,0-3,70,62.7,37.3,home,away,False,0.7861785705898092,0.9860919535096002
+ITA_1_8_Torino_Monza,SA,2026-10-23,Torino,Monza,3-2,70,62.7,37.3,home,home,True,0.27835972276541043,0.4669174724380661
+ITA_1_8_Cagliari_Bologna,SA,2026-10-24,Cagliari,Bologna,0-2,70,62.3,37.7,home,away,False,0.7751670595389761,0.9743491450291363
+ITA_1_8_Como_Sassuolo,SA,2026-10-24,Como,Sassuolo,2-0,70,62.6,37.4,home,home,True,0.280469214854244,0.4691705600365101
+ITA_1_8_Napoli_Roma,SA,2026-10-24,Napoli,Roma,3-3,70,62.1,37.9,home,draw,False,0.029304595367490673,0.6931471805599453
+ITA_1_8_Lazio_Parma,SA,2026-10-24,Lazio,Parma,2-1,70,63.1,36.9,home,home,True,0.27262997535606903,0.46078005180840764
+ITA_1_8_Internazionale_Fiorentina,SA,2026-10-25,Internazionale,Fiorentina,2-1,70,62.7,37.3,home,home,True,0.2776574599444045,0.4661666412710498
+ITA_1_8_Atalanta_Frosinone,SA,2026-10-25,Atalanta,Frosinone,4-4,70,62.7,37.3,home,draw,False,0.032363358219171814,0.6931471805599453
+ITA_1_8_Genoa_Venezia,SA,2026-10-25,Genoa,Venezia,1-0,70,63.0,37.0,home,home,True,0.2736044374350756,0.46182570307092996
+ITA_1_8_Lecce_Juventus,SA,2026-10-25,Lecce,Juventus,0-2,70,62.4,37.6,home,away,False,0.7778994016468124,0.9772578263570832
+ITA_1_8_Udinese_Milan,SA,2026-10-25,Udinese,Milan,0-2,70,63.2,36.8,home,away,False,0.7985317936982115,0.9993324692639465
+ITA_1_9_Sassuolo_Lazio,SA,2026-10-27,Sassuolo,Lazio,2-6,70,62.7,37.3,home,away,False,0.7871688168861573,0.9871506832551029
+ITA_1_9_Roma_Cagliari,SA,2026-10-27,Roma,Cagliari,4-2,70,63.2,36.8,home,home,True,0.27055386185087155,0.4585496747197013
+ITA_1_9_Torino_Como,SA,2026-10-27,Torino,Como,1-3,70,63.2,36.8,home,away,False,0.8000460522005137,1.0009604948620612
+ITA_1_9_Milan_Bologna,SA,2026-10-28,Milan,Bologna,2-4,70,62.9,37.1,home,away,False,0.7905646879841919,0.9907848733327473
+ITA_1_9_Parma_Udinese,SA,2026-10-28,Parma,Udinese,0-0,70,61.9,38.1,home,draw,False,0.028304808282795073,0.6931471805599453
+ITA_1_9_Venezia_Internazionale,SA,2026-10-28,Venezia,Internazionale,0-2,70,62.7,37.3,home,away,False,0.787110143318137,0.9870879392658475
+ITA_1_9_Genoa_Juventus,SA,2026-10-28,Genoa,Juventus,2-0,70,62.9,37.1,home,home,True,0.27527221328804374,0.46361353763396973
+ITA_1_9_Monza_Napoli,SA,2026-10-28,Monza,Napoli,1-4,70,62.6,37.4,home,away,False,0.7849127552033155,0.9847392574613423
+ITA_1_9_Frosinone_Lecce,SA,2026-10-29,Frosinone,Lecce,5-1,70,62.8,37.2,home,home,True,0.27673916940340426,0.4651842596371186
+ITA_1_9_Fiorentina_Atalanta,SA,2026-10-29,Fiorentina,Atalanta,2-2,70,62.6,37.4,home,draw,False,0.03163451749728704,0.6931471805599453
+ITA_1_10_Bologna_Monza,SA,2026-10-31,Bologna,Monza,2-1,70,62.5,37.5,home,home,True,0.28146735904697495,0.47023546098882846
+ITA_1_10_Udinese_Roma,SA,2026-10-31,Udinese,Roma,2-5,70,62.5,37.5,home,away,False,0.78241102845399,0.9820679905098939
+ITA_1_10_Milan_Internazionale,SA,2026-10-31,Milan,Internazionale,3-1,70,62.8,37.2,home,home,True,0.27746898463418,0.4659650654920431
+ITA_1_10_Como_Venezia,SA,2026-11-01,Como,Venezia,1-0,70,62.7,37.3,home,home,True,0.2783322345831351,0.4668880904042326
+ITA_1_10_Frosinone_Torino,SA,2026-11-01,Frosinone,Torino,2-0,70,62.4,37.6,home,home,True,0.2824889627127738,0.4713246093452638
+ITA_1_10_Lazio_Cagliari,SA,2026-11-01,Lazio,Cagliari,2-1,70,63.7,36.3,home,home,True,0.26388864183971383,0.45136467263007884
+ITA_1_10_Lecce_Genoa,SA,2026-11-01,Lecce,Genoa,1-2,70,62.3,37.7,home,away,False,0.7772294493037541,0.976544327185385
+ITA_1_10_Juventus_Napoli,SA,2026-11-01,Juventus,Napoli,2-0,70,62.1,37.9,home,home,True,0.28680889995725156,0.47592158609200313
+ITA_1_10_Sassuolo_Fiorentina,SA,2026-11-02,Sassuolo,Fiorentina,2-4,70,62.4,37.6,home,away,False,0.7780932768861856,0.9774643411196555
+ITA_1_10_Atalanta_Parma,SA,2026-11-02,Atalanta,Parma,0-3,70,62.8,37.2,home,away,False,0.7897243101394823,0.98988501665687
+ITA_1_11_Venezia_Udinese,SA,2026-11-06,Venezia,Udinese,2-1,70,63.2,36.8,home,home,True,0.2704645395894562,0.4584536355413678
+ITA_1_11_Cagliari_Frosinone,SA,2026-11-07,Cagliari,Frosinone,1-0,70,62.6,37.4,home,home,True,0.2794597984177015,0.46809285922045657
+ITA_1_11_Torino_Lecce,SA,2026-11-07,Torino,Lecce,1-1,70,62.5,37.5,home,draw,False,0.03140390549355981,0.6931471805599453
+ITA_1_11_Parma_Bologna,SA,2026-11-07,Parma,Bologna,1-2,70,63.0,37.0,home,away,False,0.7936426236543606,0.9940834929220068
+ITA_1_11_Roma_Sassuolo,SA,2026-11-07,Roma,Sassuolo,3-0,70,63.8,36.2,home,home,True,0.2623234919442219,0.4496718808487285
+ITA_1_11_Napoli_Lazio,SA,2026-11-08,Napoli,Lazio,1-1,70,63.1,36.9,home,draw,False,0.03409765115896379,0.6931471805599453
+ITA_1_11_Genoa_Milan,SA,2026-11-08,Genoa,Milan,1-2,70,62.3,37.7,home,away,False,0.7750204244347689,0.9741931407810129
+ITA_1_11_Monza_Atalanta,SA,2026-11-08,Monza,Atalanta,0-1,70,61.9,38.1,home,away,False,0.7672420836271506,0.9659314171650598
+ITA_1_11_Internazionale_Como,SA,2026-11-08,Internazionale,Como,2-0,70,63.5,36.5,home,home,True,0.2671594916882998,0.45489534456211894
+ITA_1_11_Fiorentina_Juventus,SA,2026-11-08,Fiorentina,Juventus,2-2,70,62.2,37.8,home,draw,False,0.029694402572739153,0.6931471805599453
+ITA_1_12_Como_Cagliari,SA,2026-11-21,Como,Cagliari,2-0,70,99.7,0.3,home,home,True,2.314547159071928e-05,0.0034076719199751886
+ITA_1_12_Lazio_Lecce,SA,2026-11-21,Lazio,Lecce,3-0,70,62.4,37.6,home,home,True,0.28289894282883465,0.4717614752059679
+ITA_1_12_Parma_Roma,SA,2026-11-21,Parma,Roma,1-5,70,62.2,37.8,home,away,False,0.7749685952617503,0.9741380023117658
+ITA_1_12_Napoli_Torino,SA,2026-11-21,Napoli,Torino,1-0,70,62.8,37.2,home,home,True,0.2765589634841249,0.4649913985825587
+ITA_1_12_Juventus_Venezia,SA,2026-11-22,Juventus,Venezia,4-0,70,63.7,36.3,home,home,True,0.26360552859525876,0.4510586312840123
+ITA_1_12_Bologna_Udinese,SA,2026-11-22,Bologna,Udinese,1-1,70,62.5,37.5,home,draw,False,0.03132637240032019,0.6931471805599453
+ITA_1_12_Sassuolo_Genoa,SA,2026-11-22,Sassuolo,Genoa,0-2,70,62.8,37.2,home,away,False,0.7890763070906442,0.9891913762431617
+ITA_1_12_Milan_Frosinone,SA,2026-11-22,Milan,Frosinone,5-1,70,63.1,36.9,home,home,True,0.27233583714389786,0.46046427334947193
+ITA_1_12_Atalanta_Internazionale,SA,2026-11-22,Atalanta,Internazionale,4-4,70,62.1,37.9,home,draw,False,0.029133480013706102,0.6931471805599453
+ITA_1_12_Monza_Fiorentina,SA,2026-11-23,Monza,Fiorentina,3-0,70,62.2,37.8,home,home,True,0.28578895959964756,0.4748374725281261
+ITA_1_13_Venezia_Bologna,SA,2026-11-27,Venezia,Bologna,0-0,70,62.5,37.5,home,draw,False,0.03109539442072856,0.6931471805599453
+ITA_1_13_Frosinone_Parma,SA,2026-11-28,Frosinone,Parma,3-0,70,63.0,37.0,home,home,True,0.27389742927944194,0.46213994876798475
+ITA_1_13_Torino_Lazio,SA,2026-11-28,Torino,Lazio,1-2,70,62.3,37.7,home,away,False,0.7760794340450041,0.9753200305478816
+ITA_1_13_Internazionale_Genoa,SA,2026-11-28,Internazionale,Genoa,4-0,70,63.5,36.5,home,home,True,0.26648747902664804,0.45417070557355405
+ITA_1_13_Udinese_Fiorentina,SA,2026-11-29,Udinese,Fiorentina,1-0,70,63.2,36.8,home,home,True,0.27056442705557304,0.45856103397535664
+ITA_1_13_Sassuolo_Napoli,SA,2026-11-29,Sassuolo,Napoli,0-0,70,62.2,37.8,home,draw,False,0.029721557841336847,0.6931471805599453
+ITA_1_13_Roma_Monza,SA,2026-11-29,Roma,Monza,4-0,70,63.5,36.5,home,home,True,0.266531568633692,0.4542182597895245
+ITA_1_13_Como_Juventus,SA,2026-11-29,Como,Juventus,3-0,70,62.9,37.1,home,home,True,0.2752101137339329,0.46354700769105844
+FRA_1_1_Olympique de Marseille_RC Strasbourg Alsace,FL1,2026-08-21,Olympique de Marseille,RC Strasbourg Alsace,4-0,70,62.7,37.3,home,home,True,0.27769564215585896,0.46620747405103385
+FRA_1_1_RC Lens_AJ Auxerre,FL1,2026-08-22,RC Lens,AJ Auxerre,5-2,70,61.4,38.6,home,home,True,0.2972896188347809,0.48701929249210685
+FRA_1_1_Estac Troyes_Paris FC,FL1,2026-08-22,Estac Troyes,Paris FC,0-0,70,62.6,37.4,home,draw,False,0.031593292812721545,0.6931471805599453
+FRA_1_1_Le Mans FC_Stade Brestois 29,FL1,2026-08-22,Le Mans FC,Stade Brestois 29,2-2,70,62.8,37.2,home,draw,False,0.03256548978520445,0.6931471805599453
+FRA_1_1_OGC Nice_FC Lorient,FL1,2026-08-22,OGC Nice,FC Lorient,0-0,70,63.1,36.9,home,draw,False,0.03413855125684602,0.6931471805599453
+FRA_1_1_Toulouse FC_Olympique Lyonnais,FL1,2026-08-22,Toulouse FC,Olympique Lyonnais,0-2,70,62.3,37.7,home,away,False,0.7760003951606158,0.975235908154767
+FRA_1_1_Angers SCO_LOSC Lille,FL1,2026-08-23,Angers SCO,LOSC Lille,0-2,70,63.1,36.9,home,away,False,0.7953513476797279,0.9959166676089692
+FRA_1_1_Havre Athletic Club_AS Monaco,FL1,2026-08-23,Havre Athletic Club,AS Monaco,0-1,70,10.6,89.4,away,away,True,0.022592724058572444,0.11236761388017322
+FRA_1_1_Stade Rennais FC_Paris Saint-Germain,FL1,2026-08-23,Stade Rennais FC,Paris Saint-Germain,2-2,70,62.6,37.4,home,draw,False,0.03156614908499048,0.6931471805599453
+FRA_1_2_LOSC Lille_Paris Saint-Germain,FL1,2026-08-28,LOSC Lille,Paris Saint-Germain,2-2,70,62.4,37.6,home,draw,False,0.030519485795032254,0.6931471805599453
+FRA_1_2_RC Strasbourg Alsace_RC Lens,FL1,2026-08-29,RC Strasbourg Alsace,RC Lens,2-1,70,62.1,37.9,home,home,True,0.28665877744343893,0.4757620654669842
+FRA_1_2_AJ Auxerre_Angers SCO,FL1,2026-08-29,AJ Auxerre,Angers SCO,1-3,70,63.0,37.0,home,away,False,0.7926673373073889,0.99303779551959
+FRA_1_2_FC Lorient_Estac Troyes,FL1,2026-08-29,FC Lorient,Estac Troyes,1-2,70,63.4,36.6,home,away,False,0.804397360519688,1.0056449220322912
+FRA_1_2_Olympique Lyonnais_Havre Athletic Club,FL1,2026-08-29,Olympique Lyonnais,Havre Athletic Club,1-1,70,63.0,37.0,home,draw,False,0.033619488951278434,0.6931471805599453
+FRA_1_2_Stade Brestois 29_Toulouse FC,FL1,2026-08-29,Stade Brestois 29,Toulouse FC,2-2,70,63.4,36.6,home,draw,False,0.035919948447212295,0.6931471805599453
+FRA_1_2_Paris FC_OGC Nice,FL1,2026-08-30,Paris FC,OGC Nice,3-0,70,62.8,37.2,home,home,True,0.2772268748481034,0.46570608639310923
+FRA_1_2_Stade Rennais FC_Le Mans FC,FL1,2026-08-30,Stade Rennais FC,Le Mans FC,3-2,70,62.9,37.1,home,home,True,0.27587802450804344,0.4642624082038794
+FRA_1_2_AS Monaco_Olympique de Marseille,FL1,2026-08-30,AS Monaco,Olympique de Marseille,2-0,70,62.9,37.1,home,home,True,0.27461402239749877,0.4629082323102024
+FRA_1_3_Toulouse FC_LOSC Lille,FL1,2026-09-03,Toulouse FC,LOSC Lille,0-1,70,10.8,89.2,away,away,True,0.023316951381085457,0.11426047132476942
+FRA_1_3_Olympique Lyonnais_AJ Auxerre,FL1,2026-09-04,Olympique Lyonnais,AJ Auxerre,3-1,70,63.1,36.9,home,home,True,0.2716779502406028,0.45975772801822673
+FRA_1_3_Paris Saint-Germain_AS Monaco,FL1,2026-09-04,Paris Saint-Germain,AS Monaco,1-2,70,63.2,36.8,home,away,False,0.7991738461137953,1.0000226241179742
+FRA_1_3_RC Lens_FC Lorient,FL1,2026-09-05,RC Lens,FC Lorient,0-1,70,62.5,37.5,home,away,False,0.7815271858506394,0.9811249354081364
+FRA_1_3_Havre Athletic Club_Stade Brestois 29,FL1,2026-09-05,Havre Athletic Club,Stade Brestois 29,1-2,70,62.9,37.1,home,away,False,0.792002244040071,0.9923249437424818
+FRA_1_3_OGC Nice_Le Mans FC,FL1,2026-09-05,OGC Nice,Le Mans FC,1-1,70,63.2,36.8,home,draw,False,0.03473934495112453,0.6931471805599453
+FRA_1_3_Estac Troyes_RC Strasbourg Alsace,FL1,2026-09-06,Estac Troyes,RC Strasbourg Alsace,2-6,70,62.4,37.6,home,away,False,0.7794185855356215,0.9788765058992048
+FRA_1_3_Angers SCO_Stade Rennais FC,FL1,2026-09-06,Angers SCO,Stade Rennais FC,1-2,70,62.9,37.1,home,away,False,0.7912690071220804,0.9915392970049437
+FRA_1_3_Olympique de Marseille_Paris FC,FL1,2026-09-06,Olympique de Marseille,Paris FC,2-3,70,62.6,37.4,home,away,False,0.7844764432111397,0.9842731699772707
+FRA_1_4_Stade Rennais FC_Olympique de Marseille,FL1,2026-09-11,Stade Rennais FC,Olympique de Marseille,1-0,70,63.2,36.8,home,home,True,0.2706169513140333,0.4586175044322262
+FRA_1_4_RC Strasbourg Alsace_AS Monaco,FL1,2026-09-12,RC Strasbourg Alsace,AS Monaco,1-1,70,61.7,38.3,home,draw,False,0.027210402024633408,0.6931471805599453
+FRA_1_4_AJ Auxerre_OGC Nice,FL1,2026-09-12,AJ Auxerre,OGC Nice,1-0,70,62.6,37.4,home,home,True,0.27943981076875224,0.46807151155812077
+FRA_1_4_FC Lorient_Toulouse FC,FL1,2026-09-12,FC Lorient,Toulouse FC,2-2,70,62.8,37.2,home,draw,False,0.03260565571630871,0.6931471805599453
+FRA_1_4_Havre Athletic Club_Angers SCO,FL1,2026-09-12,Havre Athletic Club,Angers SCO,0-0,70,62.4,37.6,home,draw,False,0.030965357546191934,0.6931471805599453
+FRA_1_4_Paris FC_Olympique Lyonnais,FL1,2026-09-12,Paris FC,Olympique Lyonnais,0-0,70,62.8,37.2,home,draw,False,0.03290591575092778,0.6931471805599453
+FRA_1_4_LOSC Lille_Estac Troyes,FL1,2026-09-13,LOSC Lille,Estac Troyes,2-0,70,63.1,36.9,home,home,True,0.2729214356145383,0.46109288562056056
+FRA_1_4_Le Mans FC_RC Lens,FL1,2026-09-13,Le Mans FC,RC Lens,2-2,70,62.9,37.1,home,draw,False,0.03319593227872367,0.6931471805599453
+FRA_1_4_Stade Brestois 29_Paris Saint-Germain,FL1,2026-09-13,Stade Brestois 29,Paris Saint-Germain,0-1,70,62.9,37.1,home,away,False,0.7912631204551533,0.9915329905996788
+FRA_1_5_AS Monaco_RC Lens,FL1,2026-09-18,AS Monaco,RC Lens,2-1,70,63.0,37.0,home,home,True,0.27445106441160216,0.4627335558820836
+FRA_1_5_Paris FC_RC Strasbourg Alsace,FL1,2026-09-19,Paris FC,RC Strasbourg Alsace,2-1,70,62.3,37.7,home,home,True,0.2836129359623636,0.47252199085388025
+FRA_1_5_Angers SCO_Estac Troyes,FL1,2026-09-19,Angers SCO,Estac Troyes,2-0,70,63.0,37.0,home,home,True,0.2740242325911779,0.46227592898352926
+FRA_1_5_Le Mans FC_FC Lorient,FL1,2026-09-19,Le Mans FC,FC Lorient,2-1,70,62.8,37.2,home,home,True,0.27646761176811874,0.4648936218137277
+FRA_1_5_Olympique Lyonnais_Stade Rennais FC,FL1,2026-09-19,Olympique Lyonnais,Stade Rennais FC,4-0,70,62.2,37.8,home,home,True,0.2859564615012325,0.47501556533103095
+FRA_1_5_Toulouse FC_Havre Athletic Club,FL1,2026-09-19,Toulouse FC,Havre Athletic Club,3-2,70,62.1,37.9,home,home,True,0.28790543095906834,0.4770862700816157
+FRA_1_5_AJ Auxerre_Stade Brestois 29,FL1,2026-09-20,AJ Auxerre,Stade Brestois 29,2-1,70,62.9,37.1,home,home,True,0.27457115313980607,0.4628622823564767
+FRA_1_5_OGC Nice_LOSC Lille,FL1,2026-09-20,OGC Nice,LOSC Lille,2-1,70,63.0,37.0,home,home,True,0.2741659843508272,0.4624279241286286
+FRA_1_5_Olympique de Marseille_Paris Saint-Germain,FL1,2026-09-20,Olympique de Marseille,Paris Saint-Germain,1-2,70,63.2,36.8,home,away,False,0.7976053931682218,0.9983370131736069
+FRA_1_6_RC Lens_Olympique Lyonnais,FL1,2026-10-09,RC Lens,Olympique Lyonnais,2-1,70,63.1,36.9,home,home,True,0.27218418883841805,0.46030144036760273
+FRA_1_6_LOSC Lille_Havre Athletic Club,FL1,2026-10-10,LOSC Lille,Havre Athletic Club,1-0,70,62.7,37.3,home,home,True,0.2787026295749389,0.46728395514798204
+FRA_1_6_AS Monaco_Toulouse FC,FL1,2026-10-10,AS Monaco,Toulouse FC,2-2,70,63.0,37.0,home,draw,False,0.0338561367588401,0.6931471805599453
+FRA_1_6_FC Lorient_Paris FC,FL1,2026-10-10,FC Lorient,Paris FC,1-0,70,63.1,36.9,home,home,True,0.2728709452731141,0.4610386976474089
+FRA_1_6_Paris Saint-Germain_Le Mans FC,FL1,2026-10-10,Paris Saint-Germain,Le Mans FC,3-1,70,62.4,37.6,home,home,True,0.28340133570898973,0.4722966427237537
+FRA_1_6_Stade Brestois 29_Angers SCO,FL1,2026-10-10,Stade Brestois 29,Angers SCO,5-1,70,63.4,36.6,home,home,True,0.2684797831587967,0.45631790704844716
+FRA_1_6_OGC Nice_RC Strasbourg Alsace,FL1,2026-10-11,OGC Nice,RC Strasbourg Alsace,2-1,70,63.3,36.7,home,home,True,0.2693246047187017,0.4572273946500354
+FRA_1_6_Stade Rennais FC_AJ Auxerre,FL1,2026-10-11,Stade Rennais FC,AJ Auxerre,4-1,70,62.1,37.9,home,home,True,0.28767951410507364,0.47684638249578326
+FRA_1_6_Estac Troyes_Olympique de Marseille,FL1,2026-10-11,Estac Troyes,Olympique de Marseille,0-2,70,63.1,36.9,home,away,False,0.795370092722992,0.995936785611843
+FRA_1_7_Le Mans FC_Toulouse FC,FL1,2026-10-16,Le Mans FC,Toulouse FC,0-3,70,63.4,36.6,home,away,False,0.803546054025722,1.004727714861636
+FRA_1_7_RC Strasbourg Alsace_Paris Saint-Germain,FL1,2026-10-17,RC Strasbourg Alsace,Paris Saint-Germain,1-3,70,62.5,37.5,home,away,False,0.7823685080712273,0.9820226133358011
+FRA_1_7_Estac Troyes_RC Lens,FL1,2026-10-17,Estac Troyes,RC Lens,1-3,70,61.9,38.1,home,away,False,0.7668945256155657,0.9655628777444017
+FRA_1_7_LOSC Lille_Stade Brestois 29,FL1,2026-10-17,LOSC Lille,Stade Brestois 29,1-1,70,63.0,37.0,home,draw,False,0.03376103736912879,0.6931471805599453
+FRA_1_7_Angers SCO_Olympique de Marseille,FL1,2026-10-18,Angers SCO,Olympique de Marseille,2-5,70,61.7,38.3,home,away,False,0.761658591872011,0.9600171524865556
+FRA_1_7_FC Lorient_AS Monaco,FL1,2026-10-18,FC Lorient,AS Monaco,1-0,70,62.3,37.7,home,home,True,0.2835735563250214,0.47248005520531156
+FRA_1_7_Havre Athletic Club_AJ Auxerre,FL1,2026-10-18,Havre Athletic Club,AJ Auxerre,1-3,70,63.0,37.0,home,away,False,0.7938427671483567,0.9942981415904967
+FRA_1_7_Paris FC_Stade Rennais FC,FL1,2026-10-18,Paris FC,Stade Rennais FC,4-3,70,63.0,37.0,home,home,True,0.27332207357233085,0.46152279055250084
+FRA_1_7_Olympique Lyonnais_OGC Nice,FL1,2026-10-18,Olympique Lyonnais,OGC Nice,2-1,70,62.9,37.1,home,home,True,0.2748948820724501,0.4632092388229013
+FRA_1_8_Stade Brestois 29_OGC Nice,FL1,2026-10-23,Stade Brestois 29,OGC Nice,1-2,70,62.8,37.2,home,away,False,0.7888174853445301,0.9889143811403588
+FRA_1_8_RC Lens_Paris FC,FL1,2026-10-24,RC Lens,Paris FC,2-1,70,62.3,37.7,home,home,True,0.2838728707513821,0.47279876831122924
+FRA_1_8_AS Monaco_LOSC Lille,FL1,2026-10-25,AS Monaco,LOSC Lille,1-1,70,63.6,36.4,home,draw,False,0.03690064638701079,0.6931471805599453
+FRA_1_8_AJ Auxerre_Le Mans FC,FL1,2026-10-25,AJ Auxerre,Le Mans FC,1-1,70,62.9,37.1,home,draw,False,0.03337571537734494,0.6931471805599453
+FRA_1_8_Angers SCO_FC Lorient,FL1,2026-10-25,Angers SCO,FC Lorient,0-0,70,63.2,36.8,home,draw,False,0.03482709723312489,0.6931471805599453
+FRA_1_8_Olympique de Marseille_Havre Athletic Club,FL1,2026-10-25,Olympique de Marseille,Havre Athletic Club,4-3,70,63.1,36.9,home,home,True,0.2729037194410136,0.4610738722495133
+FRA_1_8_Stade Rennais FC_RC Strasbourg Alsace,FL1,2026-10-25,Stade Rennais FC,RC Strasbourg Alsace,3-0,70,62.5,37.5,home,home,True,0.2806717168419245,0.4693866668396256
+FRA_1_8_Toulouse FC_Estac Troyes,FL1,2026-10-25,Toulouse FC,Estac Troyes,0-0,70,62.6,37.4,home,draw,False,0.03178315036904341,0.6931471805599453
+FRA_1_8_Paris Saint-Germain_Olympique Lyonnais,FL1,2026-10-26,Paris Saint-Germain,Olympique Lyonnais,2-0,70,63.5,36.5,home,home,True,0.26598475044856595,0.45362835362978166
+FRA_1_9_Havre Athletic Club_Paris Saint-Germain,FL1,2026-10-30,Havre Athletic Club,Paris Saint-Germain,1-5,70,62.1,37.9,home,away,False,0.7720505810756203,0.9710355961538999
+FRA_1_9_OGC Nice_Stade Rennais FC,FL1,2026-10-30,OGC Nice,Stade Rennais FC,5-2,70,62.9,37.1,home,home,True,0.2758485909952412,0.4642308893881097
+FRA_1_9_LOSC Lille_RC Lens,FL1,2026-10-30,LOSC Lille,RC Lens,1-0,70,95.9,4.1,home,home,True,0.003313625870758669,0.04155556254859036
+FRA_1_9_Estac Troyes_Le Mans FC,FL1,2026-10-31,Estac Troyes,Le Mans FC,2-0,70,63.1,36.9,home,home,True,0.2719142100230073,0.4600115028634257
+FRA_1_9_RC Strasbourg Alsace_AJ Auxerre,FL1,2026-11-01,RC Strasbourg Alsace,AJ Auxerre,5-1,70,62.5,37.5,home,home,True,0.2808498049735077,0.4695766937409411
+FRA_1_9_Olympique Lyonnais_Angers SCO,FL1,2026-11-01,Olympique Lyonnais,Angers SCO,2-0,70,63.2,36.8,home,home,True,0.27136720540380055,0.45942387622077796
+FRA_1_9_Paris FC_AS Monaco,FL1,2026-11-01,Paris FC,AS Monaco,3-1,70,62.7,37.3,home,home,True,0.27815150796762345,0.46669489764089805
+FRA_1_9_Olympique de Marseille_Toulouse FC,FL1,2026-11-01,Olympique de Marseille,Toulouse FC,2-0,70,62.4,37.6,home,home,True,0.28343543288292694,0.4723329574767175
+FRA_1_9_FC Lorient_Stade Brestois 29,FL1,2026-11-02,FC Lorient,Stade Brestois 29,0-2,70,61.8,38.2,home,away,False,0.7637566439005941,0.9622379277883871
+FRA_1_10_Toulouse FC_RC Strasbourg Alsace,FL1,2026-11-06,Toulouse FC,RC Strasbourg Alsace,3-1,70,63.1,36.9,home,home,True,0.27168669169479187,0.459767118335939
+FRA_1_10_AJ Auxerre_Paris FC,FL1,2026-11-07,AJ Auxerre,Paris FC,0-1,70,62.2,37.8,home,away,False,0.7742435172736979,0.973366753391619
+FRA_1_10_Paris Saint-Germain_Estac Troyes,FL1,2026-11-07,Paris Saint-Germain,Estac Troyes,1-0,70,95.9,4.1,home,home,True,0.0033217549623855156,0.04160757865303339
+FRA_1_10_Stade Rennais FC_LOSC Lille,FL1,2026-11-08,Stade Rennais FC,LOSC Lille,1-2,70,63.1,36.9,home,away,False,0.7975463249808481,0.9982735559412774
+FRA_1_10_Angers SCO_OGC Nice,FL1,2026-11-08,Angers SCO,OGC Nice,0-2,70,62.8,37.2,home,away,False,0.7898154088050127,0.9899825469485137
+FRA_1_10_Havre Athletic Club_FC Lorient,FL1,2026-11-08,Havre Athletic Club,FC Lorient,0-2,70,63.4,36.6,home,away,False,0.8028114912295843,1.0039365741520163
+FRA_1_10_Le Mans FC_AS Monaco,FL1,2026-11-08,Le Mans FC,AS Monaco,1-1,70,62.6,37.4,home,draw,False,0.03163661740913375,0.6931471805599453
+FRA_1_10_Stade Brestois 29_Olympique Lyonnais,FL1,2026-11-08,Stade Brestois 29,Olympique Lyonnais,2-0,70,63.9,36.1,home,home,True,0.26102060517566944,0.44826107588988967
+FRA_1_10_RC Lens_Olympique de Marseille,FL1,2026-11-08,RC Lens,Olympique de Marseille,1-2,70,62.3,37.7,home,away,False,0.7756967566073434,0.9749127665773097
+FRA_1_11_Estac Troyes_Havre Athletic Club,FL1,2026-11-20,Estac Troyes,Havre Athletic Club,3-1,70,62.1,37.9,home,home,True,0.28717339927486846,0.47630883633799004
+FRA_1_11_OGC Nice_Paris Saint-Germain,FL1,2026-11-21,OGC Nice,Paris Saint-Germain,2-3,70,62.5,37.5,home,away,False,0.7814633497946499,0.9810568364864384
+FRA_1_11_AS Monaco_AJ Auxerre,FL1,2026-11-21,AS Monaco,AJ Auxerre,1-1,70,61.1,38.9,home,draw,False,0.024860860006496836,0.6931471805599453
+FRA_1_11_LOSC Lille_Olympique Lyonnais,FL1,2026-11-21,LOSC Lille,Olympique Lyonnais,0-1,70,62.2,37.8,home,away,False,0.7743538528114697,0.9734840997057966
+FRA_1_11_RC Lens_Toulouse FC,FL1,2026-11-21,RC Lens,Toulouse FC,1-1,70,62.9,37.1,home,draw,False,0.03336028479345521,0.6931471805599453
+FRA_1_11_RC Strasbourg Alsace_Stade Brestois 29,FL1,2026-11-21,RC Strasbourg Alsace,Stade Brestois 29,0-1,70,63.4,36.6,home,away,False,0.8034099359240202,1.0045810926518786
+FRA_1_11_Paris FC_Angers SCO,FL1,2026-11-22,Paris FC,Angers SCO,4-0,70,62.9,37.1,home,home,True,0.27558334929500117,0.46394682480520527
+FRA_1_11_FC Lorient_Stade Rennais FC,FL1,2026-11-22,FC Lorient,Stade Rennais FC,1-1,70,62.3,37.7,home,draw,False,0.030331371650489873,0.6931471805599453
+FRA_1_11_Olympique de Marseille_Le Mans FC,FL1,2026-11-22,Olympique de Marseille,Le Mans FC,2-3,70,62.6,37.4,home,away,False,0.7840726997528499,0.9838419516536624
+FRA_1_12_Stade Brestois 29_Paris FC,FL1,2026-11-27,Stade Brestois 29,Paris FC,1-0,70,62.8,37.2,home,home,True,0.2761561064936372,0.4645601577888734
+FRA_1_12_Angers SCO_RC Lens,FL1,2026-11-28,Angers SCO,RC Lens,2-5,70,62.3,37.7,home,away,False,0.7751407777599261,0.9743211832900941
+FRA_1_12_Havre Athletic Club_RC Strasbourg Alsace,FL1,2026-11-28,Havre Athletic Club,RC Strasbourg Alsace,1-3,70,62.6,37.4,home,away,False,0.7841069458487553,0.9838785252981604
+FRA_1_12_Le Mans FC_LOSC Lille,FL1,2026-11-28,Le Mans FC,LOSC Lille,2-1,70,62.8,37.2,home,home,True,0.2764490956959864,0.4648738026446472
+FRA_1_12_OGC Nice_Estac Troyes,FL1,2026-11-28,OGC Nice,Estac Troyes,4-1,70,62.5,37.5,home,home,True,0.28132488574310033,0.4700835052453238
+FRA_1_12_Paris Saint-Germain_FC Lorient,FL1,2026-11-28,Paris Saint-Germain,FC Lorient,2-0,70,63.2,36.8,home,home,True,0.27066783650973747,0.45867221049679086
+FRA_1_12_AJ Auxerre_Olympique de Marseille,FL1,2026-11-29,AJ Auxerre,Olympique de Marseille,0-2,70,63.4,36.6,home,away,False,0.8028383560395606,1.0039655035071218
+FRA_1_12_Toulouse FC_Stade Rennais FC,FL1,2026-11-29,Toulouse FC,Stade Rennais FC,3-2,70,63.0,37.0,home,home,True,0.2740155065162335,0.46226657180812225
+FRA_1_12_Olympique Lyonnais_AS Monaco,FL1,2026-11-29,Olympique Lyonnais,AS Monaco,1-3,70,63.3,36.7,home,away,False,0.8015474288387245,1.0025757676772638
+NED_1_1_SC Cambuur_Excelsior Rotterdam,DED,2026-08-07,SC Cambuur,Excelsior Rotterdam,0-4,70,0.0,100.0,away,away,True,1.3219424408487208e-07,0.00025712665983049357
+NED_1_1_N.E.C. Nijmegen_Telstar,DED,2026-08-08,N.E.C. Nijmegen,Telstar,1-2,70,10.7,89.3,away,away,True,0.022986228782784446,0.11339934488724465
+NED_1_1_Go Ahead Eagles_Willem II,DED,2026-08-08,Go Ahead Eagles,Willem II,4-1,70,100.0,0.0,home,home,True,1.9495129743883425e-07,0.0003122596521998937
+NED_1_1_PSV_Fortuna Sittard,DED,2026-08-08,PSV,Fortuna Sittard,2-2,70,63.3,36.7,home,draw,False,0.035365229427226454,0.6931471805599453
+NED_1_1_AZ_ADO Den Haag,DED,2026-08-08,AZ,ADO Den Haag,2-0,70,99.7,0.3,home,home,True,2.3512640483320224e-05,0.003434640709518119
+NED_1_1_Sparta Rotterdam_Feyenoord,DED,2026-08-09,Sparta Rotterdam,Feyenoord,0-1,70,10.7,89.3,away,away,True,0.022960658291201662,0.11333253892022585
+NED_1_1_FC Groningen_FC Utrecht,DED,2026-08-09,FC Groningen,FC Utrecht,2-1,70,96.0,4.0,home,home,True,0.0032166090330650763,0.040929992130779205
+NED_1_1_PEC Zwolle_Ajax,DED,2026-08-09,PEC Zwolle,Ajax,0-2,70,1.5,98.5,away,away,True,0.0004524568869360635,0.015155153774416442
+NED_1_1_sc Heerenveen_FC Twente,DED,2026-08-09,sc Heerenveen,FC Twente,1-0,70,95.9,4.1,home,home,True,0.003396995264001606,0.04208616130611796
+NED_1_2_Telstar_Sparta Rotterdam,DED,2026-08-14,Telstar,Sparta Rotterdam,1-3,70,1.5,98.5,away,away,True,0.00044313605706553514,0.014997057147906596
+NED_1_2_Willem II_N.E.C. Nijmegen,DED,2026-08-15,Willem II,N.E.C. Nijmegen,1-4,70,0.2,99.8,away,away,True,5.6264134397875155e-06,0.0016786698512224513
+NED_1_2_FC Utrecht_AZ,DED,2026-08-15,FC Utrecht,AZ,1-4,70,0.2,99.8,away,away,True,5.966189303574727e-06,0.001728657026385417
+NED_1_2_Excelsior Rotterdam_PSV,DED,2026-08-15,Excelsior Rotterdam,PSV,1-2,70,10.5,89.5,away,away,True,0.022115685334108903,0.11110618752291933
+NED_1_2_Fortuna Sittard_SC Cambuur,DED,2026-08-15,Fortuna Sittard,SC Cambuur,3-1,70,99.6,0.4,home,home,True,3.920139497982106e-05,0.004437096867967608
+NED_1_2_ADO Den Haag_FC Groningen,DED,2026-08-16,ADO Den Haag,FC Groningen,1-4,70,0.1,99.9,away,away,True,2.262301288503539e-06,0.001064121637753335
+NED_1_2_FC Twente_PEC Zwolle,DED,2026-08-16,FC Twente,PEC Zwolle,3-1,70,99.6,0.4,home,home,True,2.7306396926613836e-05,0.0037018669349012903
+NED_1_2_Feyenoord_Go Ahead Eagles,DED,2026-08-16,Feyenoord,Go Ahead Eagles,2-2,70,63.0,37.0,home,draw,False,0.03356742615158923,0.6931471805599453
+NED_1_2_Ajax_sc Heerenveen,DED,2026-08-16,Ajax,sc Heerenveen,2-2,70,63.6,36.4,home,draw,False,0.03697052590605325,0.6931471805599453
+NED_1_3_Fortuna Sittard_AZ,DED,2026-08-22,Fortuna Sittard,AZ,0-2,70,1.6,98.4,away,away,True,0.0004939006068680567,0.0158394366790272
+NED_1_3_Sparta Rotterdam_FC Utrecht,DED,2026-08-22,Sparta Rotterdam,FC Utrecht,3-3,70,63.5,36.5,home,draw,False,0.03654464259032372,0.6931471805599453
+NED_1_3_sc Heerenveen_PEC Zwolle,DED,2026-08-22,sc Heerenveen,PEC Zwolle,0-2,70,1.5,98.5,away,away,True,0.00044376634693983993,0.015007799216411776
+NED_1_3_Go Ahead Eagles_ADO Den Haag,DED,2026-08-23,Go Ahead Eagles,ADO Den Haag,3-1,70,99.7,0.3,home,home,True,2.1495861163913403e-05,0.0032837894032668137
+NED_1_3_PSV_FC Groningen,DED,2026-08-23,PSV,FC Groningen,5-1,70,100.0,0.0,home,home,True,1.2512384194430527e-11,2.5012412409521213e-06
+NED_1_3_SC Cambuur_Feyenoord,DED,2026-08-23,SC Cambuur,Feyenoord,2-5,70,0.2,99.8,away,away,True,5.959158906055141e-06,0.001727637344050642
+NED_1_4_FC Groningen_Fortuna Sittard,DED,2026-08-28,FC Groningen,Fortuna Sittard,2-3,70,10.6,89.4,away,away,True,0.022326820446080108,0.11166595385527046
+NED_1_4_Excelsior Rotterdam_Sparta Rotterdam,DED,2026-08-29,Excelsior Rotterdam,Sparta Rotterdam,2-1,70,96.1,3.9,home,home,True,0.0030628834220140276,0.039919942244865586
+NED_1_4_AZ_Go Ahead Eagles,DED,2026-08-29,AZ,Go Ahead Eagles,5-2,70,100.0,0.0,home,home,True,9.481522182099939e-08,0.0002177565961507812
+NED_1_4_PEC Zwolle_N.E.C. Nijmegen,DED,2026-08-29,PEC Zwolle,N.E.C. Nijmegen,1-3,70,1.4,98.6,away,away,True,0.0004055207623404638,0.014341748375518087
+NED_1_4_FC Utrecht_PSV,DED,2026-08-30,FC Utrecht,PSV,1-6,70,0.0,100.0,away,away,True,1.1253341992967398e-12,7.501116727791199e-07
+NED_1_4_Feyenoord_ADO Den Haag,DED,2026-08-30,Feyenoord,ADO Den Haag,2-2,70,63.0,37.0,home,draw,False,0.033563919557549664,0.6931471805599453
+NED_1_4_Willem II_sc Heerenveen,DED,2026-08-30,Willem II,sc Heerenveen,2-2,70,62.1,37.9,home,draw,False,0.0290669062891076,0.6931471805599453
+NED_1_4_Telstar_Ajax,DED,2026-08-30,Telstar,Ajax,0-4,70,0.0,100.0,away,away,True,2.3402079069377023e-08,0.00010817719434972179
+NED_1_4_SC Cambuur_FC Twente,DED,2026-08-30,SC Cambuur,FC Twente,1-4,70,0.2,99.8,away,away,True,7.437597183424082e-06,0.0019302804696834381
+NED_1_5_Sparta Rotterdam_PEC Zwolle,DED,2026-09-04,Sparta Rotterdam,PEC Zwolle,2-2,70,62.6,37.4,home,draw,False,0.03169315327148814,0.6931471805599453
+NED_1_5_N.E.C. Nijmegen_Feyenoord,DED,2026-09-05,N.E.C. Nijmegen,Feyenoord,1-3,70,1.5,98.5,away,away,True,0.0004228070688965306,0.014646460294565887
+NED_1_5_Ajax_PSV,DED,2026-09-05,Ajax,PSV,1-3,70,1.4,98.6,away,away,True,0.0004115127063288958,0.014448082430983592
+NED_1_5_Willem II_Excelsior Rotterdam,DED,2026-09-05,Willem II,Excelsior Rotterdam,0-3,70,0.1,99.9,away,away,True,3.7498327383318845e-06,0.001370214170583135
+NED_1_5_FC Groningen_FC Twente,DED,2026-09-06,FC Groningen,FC Twente,2-2,70,63.2,36.8,home,draw,False,0.03498378938487107,0.6931471805599453
+NED_1_5_Telstar_SC Cambuur,DED,2026-09-06,Telstar,SC Cambuur,2-2,70,62.8,37.2,home,draw,False,0.032809684928017335,0.6931471805599453
+NED_1_5_sc Heerenveen_AZ,DED,2026-09-06,sc Heerenveen,AZ,2-3,70,10.8,89.2,away,away,True,0.02332407022385108,0.11427894792590061
+NED_1_5_ADO Den Haag_Fortuna Sittard,DED,2026-09-06,ADO Den Haag,Fortuna Sittard,2-3,70,10.7,89.3,away,away,True,0.02304063605753348,0.113541381696743
+NED_1_5_FC Utrecht_Go Ahead Eagles,DED,2026-09-08,FC Utrecht,Go Ahead Eagles,3-3,70,63.2,36.8,home,draw,False,0.03463375717233559,0.6931471805599453
+NED_1_3_N.E.C. Nijmegen_Excelsior Rotterdam,DED,2026-09-08,N.E.C. Nijmegen,Excelsior Rotterdam,2-2,70,63.3,36.7,home,draw,False,0.03531391507739001,0.6931471805599453
+NED_1_3_FC Twente_Telstar,DED,2026-09-09,FC Twente,Telstar,1-0,70,96.1,3.9,home,home,True,0.003115329843215994,0.04026721502585081
+NED_1_6_AZ_Willem II,DED,2026-09-11,AZ,Willem II,1-1,70,62.3,37.7,home,draw,False,0.03042263939484066,0.6931471805599453
+NED_1_6_FC Twente_ADO Den Haag,DED,2026-09-12,FC Twente,ADO Den Haag,2-0,70,99.6,0.4,home,home,True,2.6784626443447144e-05,0.003666263497226759
+NED_1_6_Go Ahead Eagles_FC Groningen,DED,2026-09-12,Go Ahead Eagles,FC Groningen,1-1,70,62.3,37.7,home,draw,False,0.03046520753123175,0.6931471805599453
+NED_1_6_Fortuna Sittard_Ajax,DED,2026-09-12,Fortuna Sittard,Ajax,1-5,70,0.0,100.0,away,away,True,4.9272743029576645e-08,0.00015697209621656533
+NED_1_6_SC Cambuur_N.E.C. Nijmegen,DED,2026-09-12,SC Cambuur,N.E.C. Nijmegen,3-0,70,100.0,0.0,home,home,True,9.413289569122566e-08,0.00021697156691562376
+NED_1_6_Excelsior Rotterdam_FC Utrecht,DED,2026-09-13,Excelsior Rotterdam,FC Utrecht,1-2,70,10.8,89.2,away,away,True,0.023539060543290496,0.1148357822888659
+NED_1_6_sc Heerenveen_Telstar,DED,2026-09-13,sc Heerenveen,Telstar,0-0,70,63.3,36.7,home,draw,False,0.03524887558329769,0.6931471805599453
+NED_1_6_PEC Zwolle_Feyenoord,DED,2026-09-13,PEC Zwolle,Feyenoord,0-7,70,0.0,100.0,away,away,True,0.0,9.992007221626415e-16
+NED_1_6_PSV_Sparta Rotterdam,DED,2026-09-13,PSV,Sparta Rotterdam,4-1,70,99.9,0.1,home,home,True,7.644393786914581e-07,0.0006184303732254293
+NED_1_3_Ajax_Willem II,DED,2026-09-15,Ajax,Willem II,5-1,70,100.0,0.0,home,home,True,2.0007922354234536e-12,1.0001985394788123e-06
+NED_1_7_FC Groningen_PEC Zwolle,DED,2026-09-18,FC Groningen,PEC Zwolle,3-0,70,100.0,0.0,home,home,True,1.4269488939202386e-07,0.00026714510464967645
+NED_1_7_ADO Den Haag_SC Cambuur,DED,2026-09-19,ADO Den Haag,SC Cambuur,1-1,70,62.4,37.6,home,draw,False,0.03075389908396404,0.6931471805599453
+NED_1_7_Sparta Rotterdam_sc Heerenveen,DED,2026-09-19,Sparta Rotterdam,sc Heerenveen,0-4,70,0.0,100.0,away,away,True,6.230303325050732e-09,5.581510135320806e-05
+NED_1_7_Ajax_Excelsior Rotterdam,DED,2026-09-19,Ajax,Excelsior Rotterdam,2-2,70,62.6,37.4,home,draw,False,0.03165909324920955,0.6931471805599453
+NED_1_7_Willem II_Fortuna Sittard,DED,2026-09-19,Willem II,Fortuna Sittard,0-1,70,10.9,89.1,away,away,True,0.023897918734318083,0.11576029044568287
+NED_1_7_Feyenoord_FC Utrecht,DED,2026-09-20,Feyenoord,FC Utrecht,5-0,70,100.0,0.0,home,home,True,0.0,9.992007221626415e-16
+NED_1_7_AZ_Telstar,DED,2026-09-20,AZ,Telstar,1-0,70,96.3,3.7,home,home,True,0.0027390927909297976,0.03770953386542281
+NED_1_7_FC Twente_PSV,DED,2026-09-20,FC Twente,PSV,3-2,70,96.1,3.9,home,home,True,0.003074021324295459,0.039993928657740124
+NED_1_7_N.E.C. Nijmegen_Go Ahead Eagles,DED,2026-09-20,N.E.C. Nijmegen,Go Ahead Eagles,1-1,70,63.5,36.5,home,draw,False,0.036306074086593004,0.6931471805599453
+NED_1_8_PSV_sc Heerenveen,DED,2026-10-09,PSV,sc Heerenveen,2-0,70,99.7,0.3,home,home,True,2.0020246587755204e-05,0.0031688935322821475
+NED_1_8_Go Ahead Eagles_Sparta Rotterdam,DED,2026-10-10,Go Ahead Eagles,Sparta Rotterdam,3-3,70,62.0,38.0,home,draw,False,0.028934676979838557,0.6931471805599453
+NED_1_8_Feyenoord_AZ,DED,2026-10-10,Feyenoord,AZ,2-0,70,99.6,0.4,home,home,True,3.383496472792819e-05,0.0041215687270492
+NED_1_8_Fortuna Sittard_FC Twente,DED,2026-10-10,Fortuna Sittard,FC Twente,1-1,70,62.6,37.4,home,draw,False,0.031743158048389945,0.6931471805599453
+NED_1_8_Ajax_N.E.C. Nijmegen,DED,2026-10-10,Ajax,N.E.C. Nijmegen,1-1,70,62.0,38.0,home,draw,False,0.0286564892982926,0.6931471805599453
+NED_1_8_FC Utrecht_Willem II,DED,2026-10-11,FC Utrecht,Willem II,3-1,70,99.7,0.3,home,home,True,2.2277784678520562e-05,0.0033430797852747607
+NED_1_8_PEC Zwolle_SC Cambuur,DED,2026-10-11,PEC Zwolle,SC Cambuur,0-1,70,10.9,89.1,away,away,True,0.023958596054843677,0.11591600665414743
+NED_1_8_Telstar_ADO Den Haag,DED,2026-10-11,Telstar,ADO Den Haag,2-2,70,62.1,37.9,home,draw,False,0.029235242488429562,0.6931471805599453
+NED_1_8_Excelsior Rotterdam_FC Groningen,DED,2026-10-11,Excelsior Rotterdam,FC Groningen,1-5,70,0.0,100.0,away,away,True,8.811166432793962e-08,0.0002099168431405508
+NED_1_9_sc Heerenveen_Excelsior Rotterdam,DED,2026-10-16,sc Heerenveen,Excelsior Rotterdam,4-0,70,100.0,0.0,home,home,True,5.3076522772689215e-09,5.151662700274461e-05
+NED_1_9_ADO Den Haag_PSV,DED,2026-10-17,ADO Den Haag,PSV,2-1,70,96.2,3.8,home,home,True,0.0028415969239147963,0.0384222515872212
+NED_1_9_Telstar_Feyenoord,DED,2026-10-17,Telstar,Feyenoord,3-4,70,10.8,89.2,away,away,True,0.023428495970489356,0.11454969554402963
+NED_1_9_Sparta Rotterdam_Willem II,DED,2026-10-17,Sparta Rotterdam,Willem II,3-2,70,95.7,4.3,home,home,True,0.0036639221920459547,0.04374440085309229
+NED_1_9_PEC Zwolle_Go Ahead Eagles,DED,2026-10-18,PEC Zwolle,Go Ahead Eagles,4-1,70,100.0,0.0,home,home,True,9.300160920079535e-08,0.00021566370588827687
+NED_1_9_SC Cambuur_AZ,DED,2026-10-18,SC Cambuur,AZ,2-2,70,62.3,37.7,home,draw,False,0.030367233097389035,0.6931471805599453
+NED_1_9_FC Groningen_Ajax,DED,2026-10-18,FC Groningen,Ajax,2-5,70,0.2,99.8,away,away,True,6.3621486863844965e-06,0.0017851490863616184
+NED_1_9_FC Twente_FC Utrecht,DED,2026-10-18,FC Twente,FC Utrecht,1-2,70,10.5,89.5,away,away,True,0.02224416097178005,0.11144708442305935
+NED_1_9_N.E.C. Nijmegen_Fortuna Sittard,DED,2026-10-18,N.E.C. Nijmegen,Fortuna Sittard,2-2,70,62.7,37.3,home,draw,False,0.03248667822861409,0.6931471805599453
+NED_1_10_Go Ahead Eagles_Telstar,DED,2026-10-23,Go Ahead Eagles,Telstar,3-2,70,95.9,4.1,home,home,True,0.003360766560794734,0.041856360896185225
+NED_1_10_FC Utrecht_PEC Zwolle,DED,2026-10-24,FC Utrecht,PEC Zwolle,1-1,70,62.7,37.3,home,draw,False,0.03219213557400897,0.6931471805599453
+NED_1_10_Willem II_SC Cambuur,DED,2026-10-24,Willem II,SC Cambuur,1-6,70,0.0,100.0,away,away,True,5.00099014717014e-13,5.000496299393524e-07
+NED_1_10_ADO Den Haag_sc Heerenveen,DED,2026-10-24,ADO Den Haag,sc Heerenveen,2-3,70,10.7,89.3,away,away,True,0.02297659036072613,0.11337416719853477
+NED_1_10_Fortuna Sittard_Excelsior Rotterdam,DED,2026-10-25,Fortuna Sittard,Excelsior Rotterdam,1-0,70,95.9,4.1,home,home,True,0.0033751764893087495,0.04194790507657956
+NED_1_10_N.E.C. Nijmegen_FC Groningen,DED,2026-10-25,N.E.C. Nijmegen,FC Groningen,2-2,70,62.4,37.6,home,draw,False,0.030729461106892342,0.6931471805599453
+NED_1_10_PSV_Feyenoord,DED,2026-10-25,PSV,Feyenoord,1-1,70,62.9,37.1,home,draw,False,0.03342172716069905,0.6931471805599453
+NED_1_10_Sparta Rotterdam_Ajax,DED,2026-10-25,Sparta Rotterdam,Ajax,1-2,70,10.9,89.1,away,away,True,0.02356533809639202,0.1149036888134268
+NED_1_10_AZ_FC Twente,DED,2026-10-25,AZ,FC Twente,0-2,70,1.4,98.6,away,away,True,0.00041707081864049704,0.014546037657093593
+NED_1_11_Feyenoord_Fortuna Sittard,DED,2026-10-31,Feyenoord,Fortuna Sittard,1-1,70,62.5,37.5,home,draw,False,0.03135595931754784,0.6931471805599453
+NED_1_11_PSV_Willem II,DED,2026-10-31,PSV,Willem II,7-0,70,100.0,0.0,home,home,True,0.0,9.992007221626415e-16
+NED_1_11_sc Heerenveen_N.E.C. Nijmegen,DED,2026-10-31,sc Heerenveen,N.E.C. Nijmegen,1-0,70,96.0,4.0,home,home,True,0.0031420589065607966,0.04044312245970637
+NED_1_11_Ajax_AZ,DED,2026-10-31,Ajax,AZ,1-0,70,96.1,3.9,home,home,True,0.0030989361006032974,0.040158967519577794
+NED_1_11_SC Cambuur_Go Ahead Eagles,DED,2026-10-31,SC Cambuur,Go Ahead Eagles,4-0,70,100.0,0.0,home,home,True,5.00099014717014e-13,5.000496299393524e-07
+NED_1_11_PEC Zwolle_ADO Den Haag,DED,2026-11-01,PEC Zwolle,ADO Den Haag,1-0,70,95.9,4.1,home,home,True,0.0033963884856943512,0.042082322166284304
+NED_1_11_Excelsior Rotterdam_FC Twente,DED,2026-11-01,Excelsior Rotterdam,FC Twente,0-9,70,0.0,100.0,away,away,True,0.0,9.992007221626415e-16
+NED_1_11_Telstar_FC Utrecht,DED,2026-11-01,Telstar,FC Utrecht,4-2,70,99.6,0.4,home,home,True,2.5011214271916157e-05,0.003542594369879813
+NED_1_11_FC Groningen_Sparta Rotterdam,DED,2026-11-01,FC Groningen,Sparta Rotterdam,2-3,70,10.9,89.1,away,away,True,0.023631702258028277,0.11507503939668255
+NED_1_12_Willem II_PEC Zwolle,DED,2026-11-06,Willem II,PEC Zwolle,1-1,70,63.0,37.0,home,draw,False,0.03355816296896616,0.6931471805599453
+NED_1_12_Fortuna Sittard_Telstar,DED,2026-11-07,Fortuna Sittard,Telstar,2-2,70,62.2,37.8,home,draw,False,0.02989694165980244,0.6931471805599453
+NED_1_12_ADO Den Haag_Sparta Rotterdam,DED,2026-11-07,ADO Den Haag,Sparta Rotterdam,3-1,70,99.7,0.3,home,home,True,1.3555942384512353e-05,0.002606848583800044
+NED_1_12_Excelsior Rotterdam_Go Ahead Eagles,DED,2026-11-07,Excelsior Rotterdam,Go Ahead Eagles,0-1,70,10.5,89.5,away,away,True,0.022252930301749817,0.11147032123304501
+NED_1_12_sc Heerenveen_Feyenoord,DED,2026-11-08,sc Heerenveen,Feyenoord,5-3,70,99.6,0.4,home,home,True,2.5946430875570952e-05,0.0036083372355054807
+NED_1_12_FC Twente_Ajax,DED,2026-11-08,FC Twente,Ajax,2-2,70,63.3,36.7,home,draw,False,0.03527578779917411,0.6931471805599453
+NED_1_12_AZ_FC Groningen,DED,2026-11-08,AZ,FC Groningen,4-3,70,96.1,3.9,home,home,True,0.00307506966997686,0.04000088594138669
+NED_1_12_SC Cambuur_PSV,DED,2026-11-08,SC Cambuur,PSV,2-5,70,0.2,99.8,away,away,True,6.620229084451339e-06,0.0018210290861018178
+NED_1_12_FC Utrecht_N.E.C. Nijmegen,DED,2026-11-08,FC Utrecht,N.E.C. Nijmegen,2-3,70,10.8,89.2,away,away,True,0.02331797718089902,0.11426313388985411
+NED_1_13_N.E.C. Nijmegen_PSV,DED,2026-11-21,N.E.C. Nijmegen,PSV,1-4,70,0.2,99.8,away,away,True,8.267002021718443e-06,0.002035170884291401
+NED_1_13_FC Utrecht_SC Cambuur,DED,2026-11-21,FC Utrecht,SC Cambuur,2-3,70,10.9,89.1,away,away,True,0.023580195719219255,0.11494206920774912
+NED_1_13_Feyenoord_Excelsior Rotterdam,DED,2026-11-21,Feyenoord,Excelsior Rotterdam,2-3,70,10.8,89.2,away,away,True,0.02333190516451766,0.11429928025884846
+NED_1_13_FC Groningen_sc Heerenveen,DED,2026-11-21,FC Groningen,sc Heerenveen,1-3,70,1.4,98.6,away,away,True,0.000400282951127339,0.014248161332230655
+NED_1_13_Telstar_PEC Zwolle,DED,2026-11-21,Telstar,PEC Zwolle,1-3,70,1.4,98.6,away,away,True,0.00036959793947904625,0.013687323987717458
+NED_1_13_FC Twente_Willem II,DED,2026-11-22,FC Twente,Willem II,2-1,70,96.2,3.8,home,home,True,0.0028572220378247637,0.038529801756946126
+NED_1_13_Ajax_ADO Den Haag,DED,2026-11-22,Ajax,ADO Den Haag,3-0,70,100.0,0.0,home,home,True,2.7120065008482614e-07,0.000368307310948697
+NED_1_13_Sparta Rotterdam_AZ,DED,2026-11-22,Sparta Rotterdam,AZ,1-5,70,0.0,100.0,away,away,True,1.8902160477876506e-07,0.00030747335765285736
+NED_1_13_Go Ahead Eagles_Fortuna Sittard,DED,2026-11-22,Go Ahead Eagles,Fortuna Sittard,0-1,70,10.3,89.7,away,away,True,0.02139118620802797,0.1091671969935955
+NED_1_14_FC Groningen_Willem II,DED,2026-11-27,FC Groningen,Willem II,1-1,70,62.3,37.7,home,draw,False,0.030181350631891164,0.6931471805599453
+NED_1_14_Excelsior Rotterdam_Telstar,DED,2026-11-28,Excelsior Rotterdam,Telstar,1-0,70,96.2,3.8,home,home,True,0.0028369457880007805,0.038390182231796126
+NED_1_14_PSV_Go Ahead Eagles,DED,2026-11-28,PSV,Go Ahead Eagles,4-0,70,100.0,0.0,home,home,True,1.1253341992967398e-12,7.501116727791199e-07
+NED_1_14_SC Cambuur_Sparta Rotterdam,DED,2026-11-28,SC Cambuur,Sparta Rotterdam,2-2,70,63.1,36.9,home,draw,False,0.034463008620428844,0.6931471805599453
+NED_1_14_ADO Den Haag_FC Utrecht,DED,2026-11-29,ADO Den Haag,FC Utrecht,3-4,70,11.3,88.7,away,away,True,0.025471851319154935,0.11974521274728489
+NED_1_14_Feyenoord_Ajax,DED,2026-11-29,Feyenoord,Ajax,1-1,70,63.9,36.1,home,draw,False,0.03862239022625481,0.6931471805599453
+NED_1_14_Fortuna Sittard_sc Heerenveen,DED,2026-11-29,Fortuna Sittard,sc Heerenveen,1-2,70,10.2,89.8,away,away,True,0.020961094685736342,0.10800238499974285
+NED_1_14_PEC Zwolle_AZ,DED,2026-11-29,PEC Zwolle,AZ,1-1,70,62.9,37.1,home,draw,False,0.0334962940766214,0.6931471805599453
+NED_1_14_N.E.C. Nijmegen_FC Twente,DED,2026-11-29,N.E.C. Nijmegen,FC Twente,0-1,70,10.5,89.5,away,away,True,0.022030565268815652,0.11087984878157023
+POR_1_1_Estoril Praia_FC Famalicão,PPL,2026-08-07,Estoril Praia,FC Famalicão,1-1,70,62.3,37.7,home,draw,False,0.030051022585825368,0.6931471805599453
+POR_1_1_Marítimo M._Casa Pia AC,PPL,2026-08-08,Marítimo M.,Casa Pia AC,1-0,70,96.0,4.0,home,home,True,0.003280262149098678,0.041341433319759285
+POR_1_1_Vitória SC_FC Arouca,PPL,2026-08-08,Vitória SC,FC Arouca,0-1,70,10.6,89.4,away,away,True,0.022527845993830738,0.1121967523677106
+POR_1_1_Estrela Amadora_Sporting CP,PPL,2026-08-08,Estrela Amadora,Sporting CP,2-2,70,62.2,37.8,home,draw,False,0.029868902311135873,0.6931471805599453
+POR_1_1_FC Porto_FC Alverca,PPL,2026-08-09,FC Porto,FC Alverca,2-0,70,99.5,0.5,home,home,True,4.110890975951966e-05,0.004544010512383645
+POR_1_1_Gil Vicente FC_Rio Ave FC,PPL,2026-08-09,Gil Vicente FC,Rio Ave FC,1-0,70,96.3,3.7,home,home,True,0.002763739481730122,0.03788205848462668
+POR_1_1_Moreirense FC_SC Braga,PPL,2026-08-09,Moreirense FC,SC Braga,2-2,70,62.9,37.1,home,draw,False,0.03334479111501983,0.6931471805599453
+POR_1_1_SL Benfica_Académico,PPL,2026-08-09,SL Benfica,Académico,2-2,70,62.3,37.7,home,draw,False,0.030445913419966365,0.6931471805599453
+POR_1_1_Santa Clara_CD Nacional,PPL,2026-08-10,Santa Clara,CD Nacional,2-2,70,62.8,37.2,home,draw,False,0.03278233074340096,0.6931471805599453
+POR_1_2_Sporting CP_Vitória SC,PPL,2026-08-14,Sporting CP,Vitória SC,3-2,70,95.8,4.2,home,home,True,0.003459555724932874,0.04248024182565772
+POR_1_2_FC Alverca_Estrela Amadora,PPL,2026-08-15,FC Alverca,Estrela Amadora,2-2,70,63.1,36.9,home,draw,False,0.03406819866782182,0.6931471805599453
+POR_1_2_Académico_Santa Clara,PPL,2026-08-15,Académico,Santa Clara,0-1,70,11.0,89.0,away,away,True,0.024183655536387107,0.11649207242787207
+POR_1_2_Rio Ave FC_FC Porto,PPL,2026-08-15,Rio Ave FC,FC Porto,0-2,70,1.2,98.8,away,away,True,0.00029709287454362783,0.012262845084668537
+POR_1_2_CD Nacional_Estoril Praia,PPL,2026-08-16,CD Nacional,Estoril Praia,2-0,70,99.6,0.4,home,home,True,2.664186601273995e-05,0.0036564620542028897
+POR_1_2_FC Arouca_Moreirense FC,PPL,2026-08-16,FC Arouca,Moreirense FC,4-0,70,100.0,0.0,home,home,True,2.0007922354234536e-12,1.0001985394788123e-06
+POR_1_2_FC Famalicão_Marítimo M.,PPL,2026-08-16,FC Famalicão,Marítimo M.,1-2,70,10.3,89.7,away,away,True,0.02104049976930062,0.10821822768010055
+POR_1_2_Casa Pia AC_SL Benfica,PPL,2026-08-17,Casa Pia AC,SL Benfica,0-7,70,0.0,100.0,away,away,True,0.0,9.992007221626415e-16
+POR_1_3_Marítimo M._Académico,PPL,2026-08-22,Marítimo M.,Académico,2-2,70,63.2,36.8,home,draw,False,0.034858806951791554,0.6931471805599453
+POR_1_3_Estoril Praia_Rio Ave FC,PPL,2026-08-22,Estoril Praia,Rio Ave FC,0-2,70,1.4,98.6,away,away,True,0.0004144062366562395,0.014499158305243266
+POR_1_3_Sporting CP_FC Alverca,PPL,2026-08-22,Sporting CP,FC Alverca,3-1,70,99.6,0.4,home,home,True,2.7122651504387164e-05,0.003689367891778356
+POR_1_3_Vitória SC_CD Nacional,PPL,2026-08-23,Vitória SC,CD Nacional,1-0,70,96.1,3.9,home,home,True,0.0029887610616761394,0.03942424095140476
+POR_1_3_Santa Clara_FC Famalicão,PPL,2026-08-23,Santa Clara,FC Famalicão,1-0,70,96.1,3.9,home,home,True,0.0030967555617853896,0.04014454880243233
+POR_1_3_FC Porto_FC Arouca,PPL,2026-08-23,FC Porto,FC Arouca,2-0,70,99.7,0.3,home,home,True,2.1089463303905027e-05,0.0032525490649486263
+POR_1_3_Gil Vicente FC_Casa Pia AC,PPL,2026-08-24,Gil Vicente FC,Casa Pia AC,2-0,70,99.6,0.4,home,home,True,3.499358353312245e-05,0.004191689526403715
+POR_1_4_Rio Ave FC_Sporting CP,PPL,2026-08-28,Rio Ave FC,Sporting CP,0-4,70,0.0,100.0,away,away,True,4.8949199307182035e-08,0.0001564558375300008
+POR_1_4_FC Alverca_Santa Clara,PPL,2026-08-29,FC Alverca,Santa Clara,1-1,70,62.8,37.2,home,draw,False,0.03256548978520445,0.6931471805599453
+POR_1_4_FC Arouca_Marítimo M.,PPL,2026-08-29,FC Arouca,Marítimo M.,2-1,70,95.9,4.1,home,home,True,0.0033195225730041494,0.04159330020566406
+POR_1_4_Académico_FC Porto,PPL,2026-08-29,Académico,FC Porto,0-3,70,0.2,99.8,away,away,True,8.29878924453216e-06,0.0020390838082765092
+POR_1_4_CD Nacional_Estrela Amadora,PPL,2026-08-30,CD Nacional,Estrela Amadora,2-3,70,10.9,89.1,away,away,True,0.023787134339163025,0.11547553635386953
+POR_1_4_Casa Pia AC_Moreirense FC,PPL,2026-08-30,Casa Pia AC,Moreirense FC,0-1,70,11.1,88.9,away,away,True,0.024685942883917865,0.11776932792363393
+POR_1_4_FC Famalicão_Gil Vicente FC,PPL,2026-08-30,FC Famalicão,Gil Vicente FC,0-0,70,62.2,37.8,home,draw,False,0.029860066618169364,0.6931471805599453
+POR_1_4_SC Braga_Vitória SC,PPL,2026-08-31,SC Braga,Vitória SC,1-0,70,96.0,4.0,home,home,True,0.003194312331006209,0.04078494964292808
+POR_1_4_SL Benfica_Estoril Praia,PPL,2026-08-31,SL Benfica,Estoril Praia,2-1,70,95.9,4.1,home,home,True,0.003351372353771703,0.0417965796760915
+POR_1_5_FC Porto_Moreirense FC,PPL,2026-09-04,FC Porto,Moreirense FC,2-1,70,96.1,3.9,home,home,True,0.0030019033968375648,0.03951255833907693
+POR_1_5_Estrela Amadora_FC Famalicão,PPL,2026-09-05,Estrela Amadora,FC Famalicão,2-2,70,62.8,37.2,home,draw,False,0.0328806893446979,0.6931471805599453
+POR_1_5_FC Alverca_SC Braga,PPL,2026-09-05,FC Alverca,SC Braga,1-2,70,10.8,89.2,away,away,True,0.02318581553810052,0.11391967010745839
+POR_1_5_Marítimo M._SL Benfica,PPL,2026-09-05,Marítimo M.,SL Benfica,0-3,70,0.2,99.8,away,away,True,9.027723368938132e-06,0.0021268451943555456
+POR_1_5_Sporting CP_CD Nacional,PPL,2026-09-05,Sporting CP,CD Nacional,2-0,70,99.6,0.4,home,home,True,2.8220057080790267e-05,0.0037634045246817648
+POR_1_5_Santa Clara_Rio Ave FC,PPL,2026-09-06,Santa Clara,Rio Ave FC,4-0,70,100.0,0.0,home,home,True,8.006339765413651e-12,2.0007943153042485e-06
+POR_1_5_Vitória SC_Casa Pia AC,PPL,2026-09-06,Vitória SC,Casa Pia AC,0-0,70,62.1,37.9,home,draw,False,0.029269631817327578,0.6931471805599453
+POR_1_5_Gil Vicente FC_Académico,PPL,2026-09-06,Gil Vicente FC,Académico,0-1,70,11.1,88.9,away,away,True,0.024444133531826964,0.11715587103873407
+POR_1_5_Estoril Praia_FC Arouca,PPL,2026-09-07,Estoril Praia,FC Arouca,0-0,70,63.6,36.4,home,draw,False,0.037018164857103415,0.6931471805599453
+POR_1_3_Moreirense FC_SL Benfica,PPL,2026-09-09,Moreirense FC,SL Benfica,0-4,70,0.0,100.0,away,away,True,8.636882494741685e-08,0.00020783019096281405
+POR_1_3_Estrela Amadora_SC Braga,PPL,2026-09-10,Estrela Amadora,SC Braga,2-1,70,96.2,3.8,home,home,True,0.0028819390131673926,0.038699357392034894
+POR_1_6_CD Nacional_FC Alverca,PPL,2026-09-12,CD Nacional,FC Alverca,1-3,70,1.4,98.6,away,away,True,0.000418471375456457,0.014570619208950803
+POR_1_6_Casa Pia AC_FC Porto,PPL,2026-09-12,Casa Pia AC,FC Porto,1-4,70,0.2,99.8,away,away,True,5.637723113331101e-06,0.0016803575719273193
+POR_1_6_Académico_Vitória SC,PPL,2026-09-12,Académico,Vitória SC,2-1,70,96.1,3.9,home,home,True,0.0029767824788672135,0.03934358157351486
+POR_1_6_FC Arouca_Santa Clara,PPL,2026-09-13,FC Arouca,Santa Clara,1-2,70,10.9,89.1,away,away,True,0.023576527751778167,0.11493259505647656
+POR_1_6_SL Benfica_Gil Vicente FC,PPL,2026-09-13,SL Benfica,Gil Vicente FC,3-1,70,99.7,0.3,home,home,True,2.4434964815419e-05,0.0035014745562174554
+POR_1_6_FC Famalicão_Sporting CP,PPL,2026-09-13,FC Famalicão,Sporting CP,1-1,70,62.5,37.5,home,draw,False,0.031012492961323343,0.6931471805599453
+POR_1_6_Rio Ave FC_Estrela Amadora,PPL,2026-09-14,Rio Ave FC,Estrela Amadora,3-3,70,63.0,37.0,home,draw,False,0.0337228163354527,0.6931471805599453
+POR_1_6_Moreirense FC_Marítimo M.,PPL,2026-09-14,Moreirense FC,Marítimo M.,3-1,70,99.6,0.4,home,home,True,3.982391777384081e-05,0.004472267499234654
+POR_1_6_SC Braga_Estoril Praia,PPL,2026-09-14,SC Braga,Estoril Praia,1-0,70,96.2,3.8,home,home,True,0.0028747202927353636,0.03864991024618492
+POR_1_7_CD Nacional_FC Famalicão,PPL,2026-09-19,CD Nacional,FC Famalicão,0-4,70,0.0,100.0,away,away,True,1.864189267658203e-07,0.0003053488634463079
+POR_1_7_Gil Vicente FC_Marítimo M.,PPL,2026-09-19,Gil Vicente FC,Marítimo M.,1-1,70,62.0,38.0,home,draw,False,0.028859488511076274,0.6931471805599453
+POR_1_7_FC Alverca_Rio Ave FC,PPL,2026-09-19,FC Alverca,Rio Ave FC,1-0,70,96.2,3.8,home,home,True,0.002881737855967732,0.03869798030182283
+POR_1_7_Sporting CP_FC Arouca,PPL,2026-09-19,Sporting CP,FC Arouca,2-2,70,62.6,37.4,home,draw,False,0.031674655336433585,0.6931471805599453
+POR_1_7_Estrela Amadora_Académico,PPL,2026-09-20,Estrela Amadora,Académico,0-2,70,1.5,98.5,away,away,True,0.0004258649248902412,0.014699718955698231
+POR_1_7_Vitória SC_Moreirense FC,PPL,2026-09-20,Vitória SC,Moreirense FC,1-1,70,62.4,37.6,home,draw,False,0.030728293303833115,0.6931471805599453
+POR_1_7_Estoril Praia_Casa Pia AC,PPL,2026-09-20,Estoril Praia,Casa Pia AC,1-2,70,11.1,88.9,away,away,True,0.024757482817151635,0.11795031611560826
+POR_1_7_Santa Clara_SC Braga,PPL,2026-09-20,Santa Clara,SC Braga,0-0,70,63.3,36.7,home,draw,False,0.03527254671569577,0.6931471805599453
+POR_1_7_FC Porto_SL Benfica,PPL,2026-09-20,FC Porto,SL Benfica,3-1,70,99.6,0.4,home,home,True,3.0879799909692724e-05,0.003937104043204224
+POR_1_8_Moreirense FC_Gil Vicente FC,PPL,2026-10-09,Moreirense FC,Gil Vicente FC,0-1,70,11.0,89.0,away,away,True,0.024327067983762475,0.11685792806947491
+POR_1_8_SC Braga_Sporting CP,PPL,2026-10-09,SC Braga,Sporting CP,1-3,70,1.6,98.4,away,away,True,0.0005034360853804756,0.015992830847266958
+POR_1_8_Marítimo M._FC Porto,PPL,2026-10-10,Marítimo M.,FC Porto,1-2,70,10.8,89.2,away,away,True,0.02329063146152502,0.11419213774967338
+POR_1_8_Académico_Estoril Praia,PPL,2026-10-10,Académico,Estoril Praia,2-1,70,95.9,4.1,home,home,True,0.0034073495323614167,0.04215162317395322
+POR_1_8_Casa Pia AC_Santa Clara,PPL,2026-10-10,Casa Pia AC,Santa Clara,0-1,70,10.9,89.1,away,away,True,0.02360738401254934,0.11501227485846298
+POR_1_8_Rio Ave FC_CD Nacional,PPL,2026-10-11,Rio Ave FC,CD Nacional,3-2,70,96.0,4.0,home,home,True,0.003253384362633951,0.04116817131401151
+POR_1_8_SL Benfica_Vitória SC,PPL,2026-10-11,SL Benfica,Vitória SC,2-0,70,99.7,0.3,home,home,True,1.5278372996661883e-05,0.0027677344768855775
+POR_1_8_FC Arouca_Estrela Amadora,PPL,2026-10-11,FC Arouca,Estrela Amadora,1-0,70,96.1,3.9,home,home,True,0.0030761271337583773,0.040007902584442694
+POR_1_8_FC Famalicão_FC Alverca,PPL,2026-10-12,FC Famalicão,FC Alverca,1-4,70,0.2,99.8,away,away,True,7.047435560678628e-06,0.0018789209010974567
+POR_1_2_SC Braga_Gil Vicente FC,PPL,2026-10-19,SC Braga,Gil Vicente FC,1-2,70,10.6,89.4,away,away,True,0.022598821162844403,0.11238365996748581
+POR_1_9_Vitória SC_Marítimo M.,PPL,2026-10-23,Vitória SC,Marítimo M.,5-0,70,100.0,0.0,home,home,True,0.0,9.992007221626415e-16
+POR_1_9_Estrela Amadora_Casa Pia AC,PPL,2026-10-24,Estrela Amadora,Casa Pia AC,0-2,70,1.4,98.6,away,away,True,0.00036922176895318886,0.01368030897677794
+POR_1_9_FC Alverca_FC Arouca,PPL,2026-10-24,FC Alverca,FC Arouca,0-1,70,10.9,89.1,away,away,True,0.02378811485553755,0.1154780591680025
+POR_1_9_Gil Vicente FC_FC Porto,PPL,2026-10-24,Gil Vicente FC,FC Porto,0-1,70,10.7,89.3,away,away,True,0.023027960821424324,0.11350830464544516
+POR_1_9_Estoril Praia_Moreirense FC,PPL,2026-10-25,Estoril Praia,Moreirense FC,1-3,70,1.3,98.7,away,away,True,0.00036376844365135187,0.013578213984820486
+POR_1_9_CD Nacional_SC Braga,PPL,2026-10-25,CD Nacional,SC Braga,1-0,70,95.9,4.1,home,home,True,0.0033690040832427895,0.041908715625711274
+POR_1_9_Rio Ave FC_FC Famalicão,PPL,2026-10-25,Rio Ave FC,FC Famalicão,0-4,70,0.0,100.0,away,away,True,1.9065849757321773e-07,0.0003088020246688056
+POR_1_9_Sporting CP_Académico,PPL,2026-10-25,Sporting CP,Académico,1-2,70,10.8,89.2,away,away,True,0.023351338702584296,0.11434969898524766
+POR_1_9_Santa Clara_SL Benfica,PPL,2026-10-26,Santa Clara,SL Benfica,1-2,70,10.9,89.1,away,away,True,0.023895671119169834,0.11575451906221776
+POR_1_10_Casa Pia AC_Sporting CP,PPL,2026-10-30,Casa Pia AC,Sporting CP,0-2,70,1.5,98.5,away,away,True,0.00045910345304256883,0.015266913049453204
+POR_1_10_Moreirense FC_Estrela Amadora,PPL,2026-10-31,Moreirense FC,Estrela Amadora,2-1,70,96.2,3.8,home,home,True,0.002874711760087526,0.03864985176356994
+POR_1_10_FC Porto_Estoril Praia,PPL,2026-10-31,FC Porto,Estoril Praia,4-0,70,100.0,0.0,home,home,True,5.359838724716136e-09,5.176927759624666e-05
+POR_1_10_FC Arouca_CD Nacional,PPL,2026-11-01,FC Arouca,CD Nacional,1-0,70,96.3,3.7,home,home,True,0.002787154953604539,0.038045280904497394
+POR_1_10_Académico_Rio Ave FC,PPL,2026-11-01,Académico,Rio Ave FC,2-1,70,96.2,3.8,home,home,True,0.002839419695797798,0.0384072428473913
+POR_1_10_Marítimo M._Santa Clara,PPL,2026-11-01,Marítimo M.,Santa Clara,0-2,70,1.4,98.6,away,away,True,0.00037240862271940313,0.013739627939292511
+POR_1_10_SC Braga_FC Famalicão,PPL,2026-11-01,SC Braga,FC Famalicão,3-0,70,100.0,0.0,home,home,True,2.67646163400545e-07,0.0003658853004206456
+POR_1_10_Gil Vicente FC_Vitória SC,PPL,2026-11-02,Gil Vicente FC,Vitória SC,0-0,70,62.4,37.6,home,draw,False,0.030735959519947925,0.6931471805599453
+POR_1_10_SL Benfica_FC Alverca,PPL,2026-11-02,SL Benfica,FC Alverca,1-0,70,96.0,4.0,home,home,True,0.0031724211750367554,0.04064207253253859
+POR_1_11_FC Famalicão_FC Arouca,PPL,2026-11-06,FC Famalicão,FC Arouca,1-0,70,96.0,4.0,home,home,True,0.0032596126539249128,0.041208381526803575
+POR_1_11_FC Alverca_Casa Pia AC,PPL,2026-11-07,FC Alverca,Casa Pia AC,1-1,70,63.3,36.7,home,draw,False,0.035553128420566335,0.6931471805599453
+POR_1_11_Sporting CP_Moreirense FC,PPL,2026-11-07,Sporting CP,Moreirense FC,1-0,70,95.9,4.1,home,home,True,0.003292144559927,0.04141781399132972
+POR_1_11_CD Nacional_Académico,PPL,2026-11-08,CD Nacional,Académico,1-0,70,96.0,4.0,home,home,True,0.0031325801025748256,0.04038082361471945
+POR_1_11_Santa Clara_Gil Vicente FC,PPL,2026-11-08,Santa Clara,Gil Vicente FC,1-2,70,10.3,89.7,away,away,True,0.021234804209363065,0.1087448793207661
+POR_1_11_Vitória SC_FC Porto,PPL,2026-11-08,Vitória SC,FC Porto,1-2,70,10.9,89.1,away,away,True,0.02368965988563923,0.1152245117867545
+POR_1_11_Estrela Amadora_SL Benfica,PPL,2026-11-08,Estrela Amadora,SL Benfica,2-3,70,10.9,89.1,away,away,True,0.023564633998217184,0.1149018697146804
+POR_1_11_Rio Ave FC_SC Braga,PPL,2026-11-08,Rio Ave FC,SC Braga,0-1,70,10.5,89.5,away,away,True,0.021927212112237936,0.11060450777063675
+POR_1_12_Marítimo M._CD Nacional,PPL,2026-11-27,Marítimo M.,CD Nacional,1-2,70,11.1,88.9,away,away,True,0.02476402408915956,0.11796685339451186
+POR_1_12_FC Arouca_Rio Ave FC,PPL,2026-11-28,FC Arouca,Rio Ave FC,0-0,70,62.0,38.0,home,draw,False,0.028814790721317506,0.6931471805599453
+POR_1_12_Moreirense FC_Santa Clara,PPL,2026-11-28,Moreirense FC,Santa Clara,0-2,70,1.4,98.6,away,away,True,0.0003994567591681352,0.014233344294865361
+POR_1_12_Académico_FC Alverca,PPL,2026-11-28,Académico,FC Alverca,1-2,70,11.0,89.0,away,away,True,0.024065150703067254,0.11618903995545743
+POR_1_12_Vitória SC_Estrela Amadora,PPL,2026-11-28,Vitória SC,Estrela Amadora,1-1,70,61.7,38.3,home,draw,False,0.02729379866953732,0.6931471805599453
+POR_1_12_Gil Vicente FC_Estoril Praia,PPL,2026-11-29,Gil Vicente FC,Estoril Praia,4-1,70,100.0,0.0,home,home,True,5.580855745352723e-08,0.00016705969212072879
+POR_1_12_FC Porto_Sporting CP,PPL,2026-11-29,FC Porto,Sporting CP,2-0,70,99.7,0.3,home,home,True,1.953653271854014e-05,0.00313031692265788

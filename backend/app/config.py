@@ -6,10 +6,11 @@ from typing import Optional
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(
-        env_file=".env",
+        env_file="../.env",
         env_file_encoding="utf-8",
         case_sensitive=False,
         extra="ignore",
+        protected_namespaces=("settings_",),
     )
 
     # Application
@@ -28,10 +29,13 @@ class Settings(BaseSettings):
     football_data_provider: str = "api_football"
     api_football_key: Optional[str] = None
     sportmonks_token: Optional[str] = None
+    football_data_org_key: Optional[str] = None
+    api_ninjas_key: Optional[str] = None
 
     # Odds Provider
     odds_provider: str = "the_odds_api"
     odds_api_key: Optional[str] = None
+    betika_country: str = "ke"
 
     # Model
     model_version: str = "v1-baseline"

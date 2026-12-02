@@ -1,0 +1,3 @@
+fixture_id,date,competition,home_team,away_team,kickoff,home_pct,away_pct,prediction,betika_home_odds,betika_draw_odds,betika_away_odds,stake,market_odds,edge_pct
+Coventry City_Ipswich_2026-12-01 23:00:00,2026-12-01,ENG_1,Coventry City,Ipswich,2026-12-01 23:00:00,87.9,12.1,home,2.55,3.55,2.85,1.88,2.55,48.7
+Inter Milan_Genoa_2026-12-01 23:00:00,2026-12-01,ITA_1,Inter Milan,Genoa,2026-12-01 23:00:00,100.0,0.0,home,1.24,6.4,12.0,1.88,1.24,19.3
